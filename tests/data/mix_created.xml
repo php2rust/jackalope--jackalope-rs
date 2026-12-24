@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <nodeType hasOrderableChildNodes="false" isAbstract="false" isMixin="true" isQueryable="true" name="mix:created">
+        <propertyDefinition autoCreated="true" declaringNodeType="mix:created" fullTextSearchable="true" mandatory="false" multiple="false" name="jcr:createdBy" onParentVersion="COPY" protected="true" queryOrderable="true" requiredType="String">
+            <valueConstraints/>
+            <availableQueryOperators>
+                <availableQueryOperator>jcr.operator.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.not.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.greater.than</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.greater.than.or.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.less.than</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.less.than.or.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.like</availableQueryOperator>
+            </availableQueryOperators>
+        </propertyDefinition>
+        <propertyDefinition autoCreated="true" declaringNodeType="mix:created" fullTextSearchable="true" mandatory="false" multiple="false" name="jcr:created" onParentVersion="COPY" protected="true" queryOrderable="true" requiredType="Date">
+            <valueConstraints/>
+            <availableQueryOperators>
+                <availableQueryOperator>jcr.operator.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.not.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.greater.than</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.greater.than.or.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.less.than</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.less.than.or.equal.to</availableQueryOperator>
+                <availableQueryOperator>jcr.operator.like</availableQueryOperator>
+            </availableQueryOperators>
+        </propertyDefinition>
+    </nodeType>
