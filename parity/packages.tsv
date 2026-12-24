@@ -1,0 +1,4 @@
+# Upstream packages, checked out at upstream/<package> by
+# scripts/fetch-upstream.sh.
+# package	version	reference	repository
+jackalope/jackalope	2.0.1	6b1d94cb0322b623ae34d69d0b564c967ddb9f15	https://github.com/jackalope/jackalope.git
