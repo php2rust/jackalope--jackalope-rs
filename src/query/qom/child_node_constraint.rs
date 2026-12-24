@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/ChildNodeConstraint.php
 
-use php2rust_phpcr::query::qom::{ChildNodeInterface, ConstraintInterface, ConstraintKind};
+use php2rs_phpcr_phpcr::query::qom::{ChildNodeInterface, ConstraintInterface, ConstraintKind};
 
 /// The node is a child of the node at a path.
 #[derive(Debug, Clone)]

@@ -4,13 +4,14 @@ use std::sync::Arc;
 
 use mockall::Sequence;
 use mockall::predicate::{always, eq, function};
-use php_value::{PhpArray, Value};
-use php2rust_jackalope::node_type::NodeProcessor;
-use php2rust_phpcr::mocks::{
+use php2rs_compatibility_tools::value as php_value;
+use php2rs_compatibility_tools::value::{PhpArray, Value};
+use php2rs_jackalope_jackalope::node_type::NodeProcessor;
+use php2rs_phpcr_phpcr::mocks::{
     MockNode, MockNodeDefinition, MockNodeType, MockProperty, MockPropertyDefinition,
 };
-use php2rust_phpcr::node_type::{NodeDefinitionInterface, PropertyDefinitionInterface};
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::node_type::{NodeDefinitionInterface, PropertyDefinitionInterface};
+use php2rs_phpcr_phpcr::{
     NamespaceException, NodeInterface, PropertyInterface, PropertyType, RepositoryException,
     ValueFormatException, named_items,
 };

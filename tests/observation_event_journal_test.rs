@@ -2,9 +2,11 @@
 
 use std::sync::Arc;
 
-use php2rust_jackalope::observation::{Event, EventFilter, EventJournal};
-use php2rust_phpcr::SessionInterface;
-use php2rust_phpcr::observation::{EventFilterInterface, EventInterface, EventJournalInterface};
+use php2rs_jackalope_jackalope::observation::{Event, EventFilter, EventJournal};
+use php2rs_phpcr_phpcr::SessionInterface;
+use php2rs_phpcr_phpcr::observation::{
+    EventFilterInterface, EventInterface, EventJournalInterface,
+};
 
 use crate::observation_support::event;
 use crate::support::{StubTransport, same, session_mock};

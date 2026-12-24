@@ -1,13 +1,13 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Transport/StandardNodeTypes.php
 
-use php_value::Value;
-use php2rust_phpcr::PropertyType;
-use php2rust_phpcr::query::qom::query_object_model_constants_interface::{
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpcr_phpcr::PropertyType;
+use php2rs_phpcr_phpcr::query::qom::query_object_model_constants_interface::{
     JCR_OPERATOR_EQUAL_TO, JCR_OPERATOR_GREATER_THAN, JCR_OPERATOR_GREATER_THAN_OR_EQUAL_TO,
     JCR_OPERATOR_LESS_THAN, JCR_OPERATOR_LESS_THAN_OR_EQUAL_TO, JCR_OPERATOR_LIKE,
     JCR_OPERATOR_NOT_EQUAL_TO,
 };
-use php2rust_phpcr::version::OnParentVersionAction;
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
 
 use crate::node_type::{
     ItemDefinitionData, NodeDefinitionData, NodeTypeData, PropertyDefinitionData,

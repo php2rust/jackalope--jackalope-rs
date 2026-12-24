@@ -2,15 +2,15 @@
 
 use std::sync::{Arc, Mutex, OnceLock, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::lock::LockManagerInterface;
-use php2rust_phpcr::node_type::NodeTypeManagerInterface;
-use php2rust_phpcr::observation::ObservationManagerInterface;
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::query::QueryManagerInterface;
-use php2rust_phpcr::transaction::UserTransactionInterface;
-use php2rust_phpcr::version::VersionManagerInterface;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::lock::LockManagerInterface;
+use php2rs_phpcr_phpcr::node_type::NodeTypeManagerInterface;
+use php2rs_phpcr_phpcr::observation::ObservationManagerInterface;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::query::QueryManagerInterface;
+use php2rs_phpcr_phpcr::transaction::UserTransactionInterface;
+use php2rs_phpcr_phpcr::version::VersionManagerInterface;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, NamespaceRegistryInterface, RepositoryManagerInterface, SessionInterface,
     UnsupportedRepositoryOperationException, WorkspaceInterface,
 };

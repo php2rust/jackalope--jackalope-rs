@@ -5,11 +5,11 @@ use std::collections::HashMap;
 use std::sync::Arc;
 
 use mockall::predicate::function;
-use php_value::Thrown;
-use php2rust_jackalope::item::{self, ItemCore};
-use php2rust_jackalope::{Item, NodeClass, RawNode};
-use php2rust_phpcr::mocks::{MockItemVisitor, MockNode};
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_jackalope_jackalope::item::{self, ItemCore};
+use php2rs_jackalope_jackalope::{Item, NodeClass, RawNode};
+use php2rs_phpcr_phpcr::mocks::{MockItemVisitor, MockNode};
+use php2rs_phpcr_phpcr::{
     Item as PhpcrItem, ItemInterface, ItemNotFoundException, ItemVisitorInterface, NodeInterface,
     RepositoryException, SessionInterface,
 };

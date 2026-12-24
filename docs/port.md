@@ -7,15 +7,15 @@ project.
 
 A transport keeps the data; `jackalope/jackalope-doctrine-dbal` has one for
 databases. A program gives it to a `Repository`, and works with the
-interfaces of `php2rust-phpcr` from there:
+interfaces of `php2rs-phpcr-phpcr` from there:
 
 ```rust
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
-use php2rust_jackalope::transport::TransportInterface;
-use php2rust_jackalope::{Repository, RepositoryOptions};
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_jackalope_jackalope::transport::TransportInterface;
+use php2rs_jackalope_jackalope::{Repository, RepositoryOptions};
+use php2rs_phpcr_phpcr::{
     CredentialsInterface, NodeInterface, RepositoryInterface, SessionInterface, SimpleCredentials,
 };
 

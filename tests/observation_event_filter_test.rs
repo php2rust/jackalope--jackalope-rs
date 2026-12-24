@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/Observation/EventFilterTest.php
 
-use php2rust_phpcr::observation::EventFilterInterface;
+use php2rs_phpcr_phpcr::observation::EventFilterInterface;
 
 use crate::observation_support::filter;
 use crate::support::strings;

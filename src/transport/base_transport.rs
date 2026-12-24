@@ -2,8 +2,8 @@
 
 use std::sync::atomic::{AtomicBool, AtomicI64, Ordering};
 
-use php_value::Thrown;
-use php2rust_phpcr_utils::PathHelper;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr_utils::PathHelper;
 
 /// The settings that every transport has.
 ///

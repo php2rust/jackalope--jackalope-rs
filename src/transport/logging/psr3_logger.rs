@@ -3,8 +3,8 @@
 use std::sync::{Arc, LazyLock};
 use std::{fmt, str};
 
-use php_value::{PhpArray, PhpString, Value};
-use php2rust_regex::Pcre;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::{PhpArray, PhpString, Value};
 use psr_log::{ContextValue, LoggerInterface as Psr3LoggerInterface};
 
 use crate::transport::logging::LoggerInterface;

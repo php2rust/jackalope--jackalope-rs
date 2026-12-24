@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/Selector.php
 
-use php2rust_phpcr::query::qom::{SelectorInterface, SourceInterface, SourceKind};
+use php2rs_phpcr_phpcr::query::qom::{SelectorInterface, SourceInterface, SourceKind};
 
 /// The nodes of one node type.
 #[derive(Debug, Clone)]

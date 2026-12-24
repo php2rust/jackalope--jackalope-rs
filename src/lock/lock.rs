@@ -3,10 +3,10 @@
 use std::sync::{Arc, Mutex, MutexGuard, Weak};
 use std::time::{SystemTime, UNIX_EPOCH};
 
-use php_value::Thrown;
-use php2rust_phpcr::lock::{LockInterface, LockManagerInterface};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{ExceptionClass, NodeInterface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::lock::{LockInterface, LockManagerInterface};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{ExceptionClass, NodeInterface};
 
 use crate::NotImplementedException;
 use crate::lock::LockManager;

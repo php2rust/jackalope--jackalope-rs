@@ -9,14 +9,16 @@ use std::fs;
 use std::path::PathBuf;
 use std::sync::{Arc, LazyLock};
 
-use php_value::stream::temp_stream;
-use php_value::{Thrown, Value};
-use php2rust_jackalope::query::RawColumn;
-use php2rust_jackalope::transport::TransportInterface;
-use php2rust_jackalope::{Factory, Repository, RepositoryOptions, Session};
-use php2rust_phpcr::{CredentialsInterface, PropertyType, RepositoryInterface, SimpleCredentials};
-use php2rust_phpcr_utils::ValueConverter;
-use php2rust_regex::Pcre;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::stream::temp_stream;
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_jackalope_jackalope::query::RawColumn;
+use php2rs_jackalope_jackalope::transport::TransportInterface;
+use php2rs_jackalope_jackalope::{Factory, Repository, RepositoryOptions, Session};
+use php2rs_phpcr_phpcr::{
+    CredentialsInterface, PropertyType, RepositoryInterface, SimpleCredentials,
+};
+use php2rs_phpcr_phpcr_utils::ValueConverter;
 use serde_json::Value as Json;
 
 use crate::memory_transport::{EventData, MemoryTransport};

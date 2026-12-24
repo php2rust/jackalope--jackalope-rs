@@ -1,7 +1,7 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/ObjectManagerTest.php
 
-use php2rust_jackalope::NodeClass;
-use php2rust_phpcr::{ItemInterface, NodeInterface};
+use php2rs_jackalope_jackalope::NodeClass;
+use php2rs_phpcr_phpcr::{ItemInterface, NodeInterface};
 
 use crate::support::{Fixture, assert_message, same, strings};
 

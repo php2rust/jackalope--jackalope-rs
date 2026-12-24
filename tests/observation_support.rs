@@ -2,10 +2,10 @@
 
 use std::sync::{Arc, LazyLock};
 
-use php2rust_jackalope::observation::{Event, EventFilter};
-use php2rust_phpcr::SessionInterface;
-use php2rust_phpcr::mocks::{MockNodeTypeManager, MockSession};
-use php2rust_phpcr::node_type::NodeTypeManagerInterface;
+use php2rs_jackalope_jackalope::observation::{Event, EventFilter};
+use php2rs_phpcr_phpcr::SessionInterface;
+use php2rs_phpcr_phpcr::mocks::{MockNodeTypeManager, MockSession};
+use php2rs_phpcr_phpcr::node_type::NodeTypeManagerInterface;
 
 use crate::support::session_mock;
 

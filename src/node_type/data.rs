@@ -2,7 +2,7 @@
 //!
 //! Upstream: none
 
-use php_value::Value;
+use php2rs_compatibility_tools::value::Value;
 
 /// The data of a node type, for which PHP uses an array.
 #[expect(

@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
-use php_value::Value;
-use php2rust_jackalope::Session;
-use php2rust_phpcr::{RepositoryInterface, SessionInterface, SimpleCredentials};
+use php2rs_compatibility_tools::value::Value;
+use php2rs_jackalope_jackalope::Session;
+use php2rs_phpcr_phpcr::{RepositoryInterface, SessionInterface, SimpleCredentials};
 
 use crate::support::{StubTransport, factory, repository_mock, same};
 

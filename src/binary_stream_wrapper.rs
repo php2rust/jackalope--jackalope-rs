@@ -3,13 +3,13 @@
 use std::collections::HashMap;
 use std::sync::{Arc, LazyLock, Mutex};
 
-use php_value::stream::{
+use php2rs_compatibility_tools::value::stream::{
     self, CustomStream, Resource, fclose, feof, fflush, fread, fseek, fstat, ftell, fwrite,
     register_url_opener,
 };
-use php_value::url::parse_url;
-use php_value::{PhpArray, Thrown};
-use php2rust_phpcr::poison::IgnorePoison;
+use php2rs_compatibility_tools::value::url::parse_url;
+use php2rs_compatibility_tools::value::{PhpArray, Thrown};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
 
 use crate::Session;
 

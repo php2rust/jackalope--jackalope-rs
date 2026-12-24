@@ -4,8 +4,8 @@ use std::backtrace::Backtrace;
 use std::sync::Mutex;
 use std::time::{Duration, Instant};
 
-use php_value::PhpArray;
-use php2rust_phpcr::poison::IgnorePoison;
+use php2rs_compatibility_tools::value::PhpArray;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
 
 use crate::transport::logging::LoggerInterface;
 

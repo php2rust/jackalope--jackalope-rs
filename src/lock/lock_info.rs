@@ -2,8 +2,8 @@
 
 use std::sync::{Mutex, MutexGuard};
 
-use php2rust_phpcr::lock::LockInfoInterface;
-use php2rust_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::lock::LockInfoInterface;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
 
 /// What a new lock must be.
 #[derive(Debug, Default)]

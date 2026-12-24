@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/BindVariableValue.php
 
-use php2rust_phpcr::query::qom::{
+use php2rs_phpcr_phpcr::query::qom::{
     BindVariableValueInterface, OperandInterface, OperandKind, StaticOperandInterface,
 };
 

@@ -1,7 +1,7 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/Literal.php
 
-use php_value::Value;
-use php2rust_phpcr::query::qom::{
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpcr_phpcr::query::qom::{
     LiteralInterface, OperandInterface, OperandKind, StaticOperandInterface,
 };
 

@@ -6,20 +6,20 @@ use std::iter;
 use std::sync::{Arc, Mutex, MutexGuard, OnceLock, Weak};
 
 use indexmap::IndexMap;
-use php_value::{Key, PhpArray, Thrown, Value};
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::{Key, PhpArray, Thrown, Value};
+use php2rs_phpcr_phpcr::node_type::{
     ConstraintViolationException, NoSuchNodeTypeException, NodeDefinitionInterface,
     NodeTypeInterface, NodeTypeManagerInterface,
 };
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, Filter, InvalidItemStateException, Item as PhpcrItem, ItemExistsException,
     ItemInterface, ItemNotFoundException, ItemVisitorInterface, Iter, NamedIter, NodeInterface,
     PathNotFoundException, PropertyInterface, PropertyType, RepositoryException, SessionInterface,
     items, named_items,
 };
-use php2rust_phpcr_utils::{NodeHelper, PathHelper, UUIDHelper, ValueConverter};
-use php2rust_regex::Pcre;
+use php2rs_phpcr_phpcr_utils::{NodeHelper, PathHelper, UUIDHelper, ValueConverter};
 
 use crate::item::{self, ItemCore, State, forward_item};
 use crate::property::to_value;

@@ -3,9 +3,9 @@
 use std::sync::Arc;
 
 use indexmap::IndexSet;
-use php_value::Thrown;
-use php2rust_phpcr::query::{Prefetch, QueryResultInterface, RowInterface};
-use php2rust_phpcr::{Iter, NamedIter, NodeInterface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::query::{Prefetch, QueryResultInterface, RowInterface};
+use php2rs_phpcr_phpcr::{Iter, NamedIter, NodeInterface};
 
 use crate::query::{NodeIterator, RawRow, RowIterator};
 use crate::{FactoryInterface, NodeClass, ObjectManager};

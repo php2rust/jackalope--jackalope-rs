@@ -4,8 +4,8 @@ use std::collections::HashMap;
 use std::fmt;
 use std::sync::{Arc, RwLock, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::poison::IgnorePoison;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
 
 use crate::factory_interface::{FactoryInterface, Object};
 use crate::support::alive;

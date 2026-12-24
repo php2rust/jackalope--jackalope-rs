@@ -8,16 +8,16 @@ use std::iter;
 use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
-use php_value::{PhpArray, Value};
-use php2rust_jackalope::transport::logging::{
+use php2rs_compatibility_tools::value::{PhpArray, Value};
+use php2rs_jackalope_jackalope::transport::logging::{
     DebugStack, LoggerChain, LoggerInterface, Psr3Logger,
 };
-use php2rust_jackalope::transport::{
+use php2rs_jackalope_jackalope::transport::{
     AbstractReadLoggingWrapper, AbstractReadWriteLoggingWrapper, OptionalInterfaces,
     TransportInterface, WritingInterface,
 };
-use php2rust_jackalope::{Factory, Repository, RepositoryOptions};
-use php2rust_phpcr::{CredentialsInterface, RepositoryInterface as _, SimpleCredentials};
+use php2rs_jackalope_jackalope::{Factory, Repository, RepositoryOptions};
+use php2rs_phpcr_phpcr::{CredentialsInterface, RepositoryInterface as _, SimpleCredentials};
 use psr_log::{Context, ContextValue, LogLevel};
 
 use crate::memory_transport::MemoryTransport;

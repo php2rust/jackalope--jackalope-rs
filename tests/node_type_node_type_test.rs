@@ -3,11 +3,11 @@
 use std::any::Any;
 use std::sync::Arc;
 
-use php_value::Value;
-use php2rust_jackalope::node_type::{NodeDefinition, NodeType, PropertyDefinition};
-use php2rust_phpcr::PropertyType;
-use php2rust_phpcr::node_type::{NodeTypeInterface, NodeTypeManagerInterface};
-use php2rust_phpcr::version::OnParentVersionAction;
+use php2rs_compatibility_tools::value::Value;
+use php2rs_jackalope_jackalope::node_type::{NodeDefinition, NodeType, PropertyDefinition};
+use php2rs_phpcr_phpcr::PropertyType;
+use php2rs_phpcr_phpcr::node_type::{NodeTypeInterface, NodeTypeManagerInterface};
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
 
 use crate::support::{NodeTypes, node_type_manager, same};
 

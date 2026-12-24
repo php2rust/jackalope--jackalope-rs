@@ -39,7 +39,7 @@ pub use observation_interface::ObservationInterface;
 pub use operation::Operation;
 pub use optional_interfaces::OptionalInterfaces;
 pub use permission_interface::PermissionInterface;
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 pub use query_interface::QueryInterface;
 pub use remove_node_operation::RemoveNodeOperation;
 pub use remove_property_operation::RemovePropertyOperation;

@@ -1,10 +1,17 @@
 [package]
-name = "php2rust-jackalope"
-version = "0.1.0"
+name = "php2rs-jackalope-jackalope"
+# This crate's own version, then the version of jackalope/jackalope it ports.
+version = "0.1.0+2.0.1"
 edition = "2024"
 license = "MIT"
+# Not published before the owner's decision.
 publish = false
-description = "Port of jackalope/jackalope"
+description = "Port of jackalope/jackalope to Rust, with the behaviour of the PHP package"
+repository = "https://github.com/php2rust/jackalope--jackalope-rs"
+homepage = "https://www.php2rust.io/"
+readme = "README.md"
+keywords = ["php", "php2rust", "jackalope"]
+include = ["/src", "/docs/port.md", "/README.md", "/LICENSE*"]
 # The integration tests build as one binary (tests/main.rs) instead of one
 # per file: one link and one set of build artifacts.
 autotests = false
@@ -15,19 +22,16 @@ path = "tests/main.rs"
 
 [dependencies]
 indexmap = "2.12"
-php-date = { workspace = true }
-php-value = { workspace = true }
-php2rust-dom = { workspace = true }
-php2rust-phpcr = { workspace = true }
-php2rust-phpcr-utils = { workspace = true }
-php2rust-regex = { workspace = true }
+php2rs-compatibility-tools = { workspace = true, features = ["date", "dom", "regex", "value"] }
+php2rs-phpcr-phpcr = { workspace = true }
+php2rs-phpcr-phpcr-utils = { workspace = true }
 psr-log = { workspace = true }
 quick-xml = "0.42"
 
 [dev-dependencies]
 mockall = "0.15"
-php-value = { workspace = true, features = ["vectors"] }
-php2rust-phpcr = { workspace = true, features = ["mocks"] }
+php2rs-compatibility-tools = { workspace = true, features = ["value", "vectors"] }
+php2rs-phpcr-phpcr = { workspace = true, features = ["mocks"] }
 serde_json = "1.0.154"
 
 [lints]
@@ -36,6 +40,8 @@ workspace = true
 # The package above is the whole workspace, laid out as upstream lays out
 # its repository (src/, tests/).
 [workspace]
+# The old name of this crate, forwarding to it.
+members = ["old-name"]
 resolver = "3"
 
 # PHP behaviour crates from php2rust/compatibility-tools. The php2rust
@@ -45,16 +51,13 @@ resolver = "3"
 # source with a local path in an uncommitted .cargo/config.toml (see
 # README.md).
 [workspace.dependencies]
-php-date = { package = "php2rust-date", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
-php2rust-dom = { git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
-php2rust-regex = { git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
+php2rs-compatibility-tools = { version = "0.1.0", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
 # The interfaces that Jackalope implements.
-php2rust-phpcr = { git = "https://github.com/php2rust/phpcr--phpcr-rs", branch = "main" }
+php2rs-phpcr-phpcr = { version = "0.1.0", git = "https://github.com/php2rust/phpcr--phpcr-rs", branch = "main" }
 # The path, node, value and query helpers.
-php2rust-phpcr-utils = { git = "https://github.com/php2rust/phpcr--phpcr-utils-rs", branch = "main" }
+php2rs-phpcr-phpcr-utils = { version = "0.1.0", git = "https://github.com/php2rust/phpcr--phpcr-utils-rs", branch = "main" }
 # psr/log for Transport\Logging\Psr3Logger.
-psr-log = { git = "https://github.com/php2rust/php-fig--log-rs", branch = "main" }
+psr-log = { package = "php2rs-php-fig-log", version = "0.1.0", git = "https://github.com/php2rust/php-fig--log-rs", branch = "main" }
 # Lints for every member (`[lints] workspace = true`), the same rule set as
 # symfony-rs and php2rust/compatibility-tools, plus the Google Rust style
 # guide's lints (https://google.github.io/styleguide/rustguide.html) shared

@@ -2,12 +2,12 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::query::qom::QueryObjectModelFactoryInterface;
-use php2rust_phpcr::query::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::query::qom::QueryObjectModelFactoryInterface;
+use php2rs_phpcr_phpcr::query::{
     InvalidQueryException, QueryInterface, QueryManagerInterface, query_interface,
 };
-use php2rust_phpcr::{ExceptionClass, NodeInterface};
+use php2rs_phpcr_phpcr::{ExceptionClass, NodeInterface};
 
 use crate::transport::undefined_method;
 use crate::{FactoryInterface, NotImplementedException, ObjectManager};

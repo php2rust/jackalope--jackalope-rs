@@ -4,26 +4,26 @@ use std::any::Any;
 use std::fmt;
 use std::sync::{Arc, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::SessionInterface;
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::SessionInterface;
+use php2rs_phpcr_phpcr::node_type::{
     NodeDefinitionInterface, NodeDefinitionTemplateInterface, NodeTypeDefinitionInterface,
     NodeTypeManagerInterface, NodeTypeTemplateInterface, PropertyDefinitionInterface,
     PropertyDefinitionTemplateInterface,
 };
-use php2rust_phpcr::observation::{
+use php2rs_phpcr_phpcr::observation::{
     EventFilterInterface, EventJournalInterface, ObservationManagerInterface,
 };
-use php2rust_phpcr::query::qom::{
+use php2rs_phpcr_phpcr::query::qom::{
     ColumnInterface, ConstraintInterface, OrderingInterface, QueryObjectModelFactoryInterface,
     QueryObjectModelInterface, SourceInterface,
 };
-use php2rust_phpcr::query::{
+use php2rs_phpcr_phpcr::query::{
     QueryInterface, QueryManagerInterface, QueryResultInterface, RowInterface,
 };
-use php2rust_phpcr::transaction::UserTransactionInterface;
-use php2rust_phpcr::version::VersionManagerInterface;
-use php2rust_phpcr_utils::ValueConverter;
+use php2rs_phpcr_phpcr::transaction::UserTransactionInterface;
+use php2rs_phpcr_phpcr::version::VersionManagerInterface;
+use php2rs_phpcr_phpcr_utils::ValueConverter;
 
 use crate::ObjectManager;
 use crate::node_type::{

@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_jackalope::transport::TransportInterface;
-use php2rust_jackalope::{Factory, FactoryInterface, NamespaceRegistry, Object};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_jackalope_jackalope::transport::TransportInterface;
+use php2rs_jackalope_jackalope::{Factory, FactoryInterface, NamespaceRegistry, Object};
 
 use crate::support::StubTransport;
 

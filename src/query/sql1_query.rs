@@ -2,8 +2,8 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::query::{QueryInterface, query_interface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::query::{QueryInterface, query_interface};
 
 use crate::query::{Query, QueryData, forward_query, qom};
 use crate::{FactoryInterface, ObjectManager};

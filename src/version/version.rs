@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
-use php2rust_phpcr::version::{VersionHistoryInterface, VersionInterface};
-use php2rust_phpcr::{ExceptionClass, NodeInterface};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::version::{VersionHistoryInterface, VersionInterface};
+use php2rs_phpcr_phpcr::{ExceptionClass, NodeInterface};
 
 use crate::item::Item;
 use crate::{Node, NodeClass, NotImplementedException};

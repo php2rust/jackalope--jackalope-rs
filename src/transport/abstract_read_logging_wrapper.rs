@@ -3,9 +3,9 @@
 use std::iter;
 use std::sync::{Arc, Weak};
 
-use php_value::stream::Resource;
-use php_value::{PhpArray, Thrown, Value};
-use php2rust_phpcr::{CredentialsInterface, OneOrMany};
+use php2rs_compatibility_tools::value::stream::Resource;
+use php2rs_compatibility_tools::value::{PhpArray, Thrown, Value};
+use php2rs_phpcr_phpcr::{CredentialsInterface, OneOrMany};
 
 use crate::RawNode;
 use crate::node_type::{NodeTypeData, NodeTypeManager};

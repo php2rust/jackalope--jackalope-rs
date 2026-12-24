@@ -3,20 +3,20 @@
 use std::any::Any;
 use std::sync::{Arc, Mutex, MutexGuard, OnceLock, Weak};
 
-use php_value::stream::{
+use php2rs_compatibility_tools::value::stream::{
     self, Resource, fopen, fread, fseek, fstat, ftell, is_resource, temp_stream,
 };
-use php_value::{Key, PhpArray, PhpString, Thrown, Value};
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::{Key, PhpArray, PhpString, Thrown, Value};
+use php2rs_phpcr_phpcr::node_type::{
     ConstraintViolationException, NodeTypeInterface, PropertyDefinitionInterface,
 };
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, InvalidItemStateException, Item as PhpcrItem, ItemInterface,
     ItemNotFoundException, ItemVisitorInterface, Iter, NodeInterface, OneOrMany, PropertyInterface,
     PropertyType, RepositoryException, SessionInterface, ValueFormatException, items, node_value,
 };
-use php2rust_phpcr_utils::{PathHelper, UUIDHelper, ValueConverter};
+use php2rs_phpcr_phpcr_utils::{PathHelper, UUIDHelper, ValueConverter};
 
 use crate::item::{self, ItemCore, forward_item};
 use crate::node::NodeClass;

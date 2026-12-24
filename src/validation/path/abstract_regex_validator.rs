@@ -2,9 +2,9 @@
 
 use std::fmt;
 
-use php_value::Thrown;
-use php2rust_phpcr::ExceptionClass;
-use php2rust_regex::Pcre;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::ExceptionClass;
 
 use crate::validation::{InvalidPathException, PathValidatorInterface};
 

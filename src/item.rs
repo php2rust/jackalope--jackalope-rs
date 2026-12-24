@@ -4,16 +4,16 @@ use std::any::Any;
 use std::ptr;
 use std::sync::{Arc, Mutex, MutexGuard, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::node_type::{ItemDefinitionInterface, NodeTypeInterface};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::repository_interface::OPTION_TRANSACTIONS_SUPPORTED;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::node_type::{ItemDefinitionInterface, NodeTypeInterface};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::repository_interface::OPTION_TRANSACTIONS_SUPPORTED;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, InvalidItemStateException, Item as PhpcrItem, ItemInterface,
     ItemNotFoundException, ItemVisitorInterface, NodeInterface, RepositoryException,
     SessionInterface,
 };
-use php2rust_phpcr_utils::PathHelper;
+use php2rs_phpcr_phpcr_utils::PathHelper;
 
 use crate::node::NodeClass;
 use crate::support::alive;

@@ -3,7 +3,7 @@
 //! Upstream: none
 
 use indexmap::IndexMap;
-use php_value::Value;
+use php2rs_compatibility_tools::value::Value;
 
 /// The data of a node, for which PHP uses a `\stdClass`.
 ///

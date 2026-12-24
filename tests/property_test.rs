@@ -2,9 +2,9 @@
 
 use std::collections::HashMap;
 
-use php_value::{PhpArray, Value};
-use php2rust_jackalope::{Property, RawNode};
-use php2rust_phpcr::{PropertyInterface, PropertyType, RepositoryException};
+use php2rs_compatibility_tools::value::{PhpArray, Value};
+use php2rs_jackalope_jackalope::{Property, RawNode};
+use php2rs_phpcr_phpcr::{PropertyInterface, PropertyType, RepositoryException};
 
 use crate::support::{Fixture, StubTransport, throws};
 

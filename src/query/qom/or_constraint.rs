@@ -2,7 +2,7 @@
 
 use std::sync::Arc;
 
-use php2rust_phpcr::query::qom::{ConstraintInterface, ConstraintKind, OrInterface};
+use php2rs_phpcr_phpcr::query::qom::{ConstraintInterface, ConstraintKind, OrInterface};
 
 /// Two constraints of which one must hold.
 #[derive(Debug, Clone)]

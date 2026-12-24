@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Transport/NodeTypeFilterInterface.php
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::RawNode;
 use crate::transport::TransportInterface;

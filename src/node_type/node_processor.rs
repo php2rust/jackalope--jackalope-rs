@@ -2,18 +2,20 @@
 
 use std::sync::{Arc, LazyLock};
 
-use php_value::datetime::{DateTime, DateTimeImmutable, date_default_timezone_get};
-use php_value::json::{self, JsonFlags};
-use php_value::{Key, Thrown, Value};
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::datetime::{
+    DateTime, DateTimeImmutable, date_default_timezone_get,
+};
+use php2rs_compatibility_tools::value::json::{self, JsonFlags};
+use php2rs_compatibility_tools::value::{Key, Thrown, Value};
+use php2rs_phpcr_phpcr::node_type::{
     NodeDefinitionInterface, NodeTypeInterface, PropertyDefinitionInterface,
 };
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::{
     ExceptionClass, NamespaceException, NodeInterface, PropertyInterface, PropertyType,
     RepositoryException, ValueFormatException,
 };
-use php2rust_phpcr_utils::{PathHelper, UUIDHelper};
-use php2rust_regex::Pcre;
+use php2rs_phpcr_phpcr_utils::{PathHelper, UUIDHelper};
 
 use crate::support::{text, values};
 use crate::transport::AddNodeOperation;

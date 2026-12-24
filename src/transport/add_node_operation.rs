@@ -3,7 +3,7 @@
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 
-use php2rust_phpcr::NodeInterface;
+use php2rs_phpcr_phpcr::NodeInterface;
 
 /// A session added a node.
 #[derive(Debug)]

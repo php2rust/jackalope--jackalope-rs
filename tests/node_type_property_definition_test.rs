@@ -3,17 +3,17 @@
 use std::sync::{Arc, Weak};
 
 use mockall::predicate::eq;
-use php_value::Value;
-use php2rust_jackalope::node_type::{
+use php2rs_compatibility_tools::value::Value;
+use php2rs_jackalope_jackalope::node_type::{
     ItemDefinitionData, PropertyDefinition, PropertyDefinitionData,
 };
-use php2rust_phpcr::PropertyType;
-use php2rust_phpcr::mocks::{MockNodeType, MockNodeTypeManager};
-use php2rust_phpcr::node_type::{
+use php2rs_phpcr_phpcr::PropertyType;
+use php2rs_phpcr_phpcr::mocks::{MockNodeType, MockNodeTypeManager};
+use php2rs_phpcr_phpcr::node_type::{
     ItemDefinitionInterface, NodeTypeInterface, NodeTypeManagerInterface,
     PropertyDefinitionInterface,
 };
-use php2rust_phpcr::version::OnParentVersionAction;
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
 
 use crate::support::same;
 

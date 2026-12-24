@@ -4,9 +4,9 @@ use std::any::Any;
 use std::iter;
 use std::sync::Arc;
 
-use php_value::Value;
-use php2rust_jackalope::{Repository, RepositoryOptions, Session};
-use php2rust_phpcr::{CredentialsInterface, RepositoryInterface, SimpleCredentials};
+use php2rs_compatibility_tools::value::Value;
+use php2rs_jackalope_jackalope::{Repository, RepositoryOptions, Session};
+use php2rs_phpcr_phpcr::{CredentialsInterface, RepositoryInterface, SimpleCredentials};
 
 use crate::support::{StubTransport, factory};
 

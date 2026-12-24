@@ -1,8 +1,8 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/NodeType/NodeTypeXmlConverterTest.php
 
-use php_value::Value;
-use php2rust_dom::{Document, NodeId};
-use php2rust_jackalope::node_type::{
+use php2rs_compatibility_tools::dom::{Document, NodeId};
+use php2rs_compatibility_tools::value::Value;
+use php2rs_jackalope_jackalope::node_type::{
     ItemDefinitionData, NodeDefinitionData, NodeTypeData, NodeTypeXmlConverter,
     PropertyDefinitionData,
 };

@@ -3,8 +3,8 @@
 use std::sync::Arc;
 use std::thread;
 
-use php2rust_jackalope::NamespaceRegistry;
-use php2rust_phpcr::{NamespaceException, NamespaceRegistryInterface};
+use php2rs_jackalope_jackalope::NamespaceRegistry;
+use php2rs_phpcr_phpcr::{NamespaceException, NamespaceRegistryInterface};
 
 use crate::support::{StubTransport, throws};
 

@@ -3,10 +3,10 @@
 use std::any::Any;
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_jackalope::node_type::{NamedNodeTypes, NodeType};
-use php2rust_phpcr::NamedIter;
-use php2rust_phpcr::node_type::{NodeTypeInterface, NodeTypeManagerInterface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_jackalope_jackalope::node_type::{NamedNodeTypes, NodeType};
+use php2rs_phpcr_phpcr::NamedIter;
+use php2rs_phpcr_phpcr::node_type::{NodeTypeInterface, NodeTypeManagerInterface};
 
 use crate::support::node_type_manager;
 

@@ -3,9 +3,9 @@
 use std::any::Any;
 use std::sync::Arc;
 
-use php2rust_jackalope::Workspace;
-use php2rust_jackalope::node_type::NodeTypeManager;
-use php2rust_phpcr::WorkspaceInterface;
+use php2rs_jackalope_jackalope::Workspace;
+use php2rs_jackalope_jackalope::node_type::NodeTypeManager;
+use php2rs_phpcr_phpcr::WorkspaceInterface;
 
 use crate::support::{Fixture, same};
 

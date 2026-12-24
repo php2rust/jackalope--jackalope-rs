@@ -3,10 +3,10 @@
 use std::sync::{Arc, MutexGuard};
 
 use indexmap::IndexMap;
-use php_value::Thrown;
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::version::{VersionException, VersionHistoryInterface, VersionInterface};
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::version::{VersionException, VersionHistoryInterface, VersionInterface};
+use php2rs_phpcr_phpcr::{
     ExceptionClass, ItemInterface, NamedIter, NodeInterface, named_items, node_of,
 };
 

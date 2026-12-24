@@ -3,10 +3,10 @@
 use std::sync::{Arc, Mutex};
 
 use indexmap::IndexMap;
-use php_value::Thrown;
-use php2rust_jackalope::{NodeClass, NodePathIterator, NodesByPath};
-use php2rust_phpcr::NodeInterface;
-use php2rust_phpcr::mocks::MockNode;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_jackalope_jackalope::{NodeClass, NodePathIterator, NodesByPath};
+use php2rs_phpcr_phpcr::NodeInterface;
+use php2rs_phpcr_phpcr::mocks::MockNode;
 
 use crate::support::{same, strings};
 

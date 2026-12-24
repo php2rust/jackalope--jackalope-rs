@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/NotImplementedException.php
 
-use php2rust_phpcr::ExceptionClass;
+use php2rs_phpcr_phpcr::ExceptionClass;
 
 /// A part of the specification that Jackalope does not have yet.
 ///

@@ -3,9 +3,9 @@
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 
-use php_value::Thrown;
-use php2rust_phpcr::transaction::UserTransactionInterface;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::transaction::UserTransactionInterface;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, RepositoryException, UnsupportedRepositoryOperationException,
 };
 

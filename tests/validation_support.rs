@@ -2,9 +2,9 @@
 
 use std::iter;
 
-use php_value::Thrown;
-use php2rust_jackalope::validation::{InvalidPathException, PathValidatorInterface};
-use php2rust_phpcr::{ExceptionClass, ValueFormatException};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_jackalope_jackalope::validation::{InvalidPathException, PathValidatorInterface};
+use php2rs_phpcr_phpcr::{ExceptionClass, ValueFormatException};
 
 use crate::support::throws;
 

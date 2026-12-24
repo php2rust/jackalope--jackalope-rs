@@ -2,8 +2,10 @@
 
 use std::vec;
 
-use php_value::Thrown;
-use php2rust_dom::{Document, LoadError, LoadOptions, NodeId, NodeType, load_xml};
+use php2rs_compatibility_tools::dom::{
+    Document, LoadError, LoadOptions, NodeId, NodeType, load_xml,
+};
+use php2rs_compatibility_tools::value::Thrown;
 use quick_xml::events::{BytesStart, Event};
 
 /// The namespace of the attributes that declare a namespace.

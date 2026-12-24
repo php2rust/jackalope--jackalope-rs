@@ -1,7 +1,7 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/Observation/EventFilterEventTypeTest.php
 
-use php2rust_phpcr::observation::EventFilterInterface;
-use php2rust_phpcr::observation::event_interface::{
+use php2rs_phpcr_phpcr::observation::EventFilterInterface;
+use php2rs_phpcr_phpcr::observation::event_interface::{
     NODE_ADDED, NODE_MOVED, NODE_REMOVED, PERSIST, PROPERTY_ADDED, PROPERTY_CHANGED,
     PROPERTY_REMOVED,
 };

@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/SameNode.php
 
-use php2rust_phpcr::query::qom::{ConstraintInterface, ConstraintKind, SameNodeInterface};
+use php2rs_phpcr_phpcr::query::qom::{ConstraintInterface, ConstraintKind, SameNodeInterface};
 
 /// The node is the one at a path.
 #[derive(Debug, Clone)]
