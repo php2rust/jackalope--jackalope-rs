@@ -4,7 +4,7 @@ use std::any::Any;
 use std::sync::{Arc, Mutex, MutexGuard, OnceLock, Weak};
 
 use php2rs_compatibility_tools::value::stream::{
-    self, Resource, fopen, fread, fseek, fstat, ftell, is_resource, temp_stream,
+    self, Resource, fopen, fread, fseek, ftell, is_resource, stream_size, temp_stream,
 };
 use php2rs_compatibility_tools::value::{Key, PhpArray, PhpString, Thrown, Value};
 use php2rs_phpcr_phpcr::node_type::{
@@ -295,10 +295,7 @@ fn size(value: &Value) -> Result<Value, Thrown> {
     if !is_resource(value) {
         return Ok(Value::Int(-1));
     }
-    let stat = fstat(resource)?;
-    Ok(stat
-        .and_then(|stat| stat.get(&Key::from("size")).cloned())
-        .unwrap_or(Value::Null))
+    Ok(stream_size(resource)?.map_or(Value::Null, Value::Int))
 }
 
 /// A copy of the rest of a stream. The stream itself keeps its position.
