@@ -1,108 +1,108 @@
 # jackalope/jackalope at 6b1d94cb0322b623ae34d69d0b564c967ddb9f15: upstream file	classes	code lines	status	rust files
-.php-cs-fixer.dist.php	-	14	pending	
-src/Jackalope/BinaryStreamWrapper.php	BinaryStreamWrapper	95	pending	
-src/Jackalope/Factory.php	Factory	33	pending	
-src/Jackalope/FactoryInterface.php	FactoryInterface	5	pending	
-src/Jackalope/Helper.php	Helper	12	pending	
-src/Jackalope/ImportExport/FilteredXMLReader.php	FilteredXMLReader	25	pending	
-src/Jackalope/ImportExport/ImportExport.php	ImportExport	405	pending	
-src/Jackalope/Item.php	Item	311	pending	
-src/Jackalope/Lock/Lock.php	Lock	99	pending	
-src/Jackalope/Lock/LockInfo.php	LockInfo	45	pending	
-src/Jackalope/Lock/LockManager.php	LockManager	123	pending	
-src/Jackalope/NamespaceRegistry.php	NamespaceRegistry	128	pending	
-src/Jackalope/Node.php	Node	935	pending	
-src/Jackalope/NodePathIterator.php	NodePathIterator	144	pending	
-src/Jackalope/NodeType/ItemDefinition.php	ItemDefinition	56	pending	
-src/Jackalope/NodeType/NodeDefinition.php	NodeDefinition	47	pending	
-src/Jackalope/NodeType/NodeDefinitionTemplate.php	NodeDefinitionTemplate	52	pending	
-src/Jackalope/NodeType/NodeProcessor.php	NodeProcessor	254	pending	
-src/Jackalope/NodeType/NodeType.php	NodeType	246	pending	
-src/Jackalope/NodeType/NodeTypeDefinition.php	NodeTypeDefinition	115	pending	
-src/Jackalope/NodeType/NodeTypeManager.php	NodeTypeManager	212	pending	
-src/Jackalope/NodeType/NodeTypeTemplate.php	NodeTypeTemplate	47	pending	
-src/Jackalope/NodeType/NodeTypeXmlConverter.php	NodeTypeXmlConverter	99	pending	
-src/Jackalope/NodeType/PropertyDefinition.php	PropertyDefinition	52	pending	
-src/Jackalope/NodeType/PropertyDefinitionTemplate.php	PropertyDefinitionTemplate	72	pending	
-src/Jackalope/NotImplementedException.php	NotImplementedException	4	pending	
-src/Jackalope/ObjectManager.php	ObjectManager	864	pending	
-src/Jackalope/Observation/Event.php	Event	138	pending	
-src/Jackalope/Observation/EventFilter.php	EventFilter	140	pending	
-src/Jackalope/Observation/EventJournal.php	EventJournal	73	pending	
-src/Jackalope/Observation/ObservationManager.php	ObservationManager	52	pending	
-src/Jackalope/Property.php	Property	422	pending	
-src/Jackalope/Query/NodeIterator.php	NodeIterator	69	pending	
-src/Jackalope/Query/QOM/AndConstraint.php	AndConstraint	27	pending	
-src/Jackalope/Query/QOM/BindVariableValue.php	BindVariableValue	14	pending	
-src/Jackalope/Query/QOM/ChildNodeConstraint.php	ChildNodeConstraint	25	pending	
-src/Jackalope/Query/QOM/ChildNodeJoinCondition.php	ChildNodeJoinCondition	20	pending	
-src/Jackalope/Query/QOM/Column.php	Column	29	pending	
-src/Jackalope/Query/QOM/ComparisonConstraint.php	ComparisonConstraint	32	pending	
-src/Jackalope/Query/QOM/DescendantNodeConstraint.php	DescendantNodeConstraint	25	pending	
-src/Jackalope/Query/QOM/DescendantNodeJoinCondition.php	DescendantNodeJoinCondition	20	pending	
-src/Jackalope/Query/QOM/EquiJoinCondition.php	EquiJoinCondition	32	pending	
-src/Jackalope/Query/QOM/FullTextSearchConstraint.php	FullTextSearchConstraint	31	pending	
-src/Jackalope/Query/QOM/FullTextSearchScore.php	FullTextSearchScore	14	pending	
-src/Jackalope/Query/QOM/Join.php	Join	38	pending	
-src/Jackalope/Query/QOM/Length.php	Length	15	pending	
-src/Jackalope/Query/QOM/Literal.php	Literal	14	pending	
-src/Jackalope/Query/QOM/LowerCase.php	LowerCase	15	pending	
-src/Jackalope/Query/QOM/NodeLocalName.php	NodeLocalName	14	pending	
-src/Jackalope/Query/QOM/NodeName.php	NodeName	14	pending	
-src/Jackalope/Query/QOM/NotConstraint.php	NotConstraint	21	pending	
-src/Jackalope/Query/QOM/OrConstraint.php	OrConstraint	27	pending	
-src/Jackalope/Query/QOM/Ordering.php	Ordering	21	pending	
-src/Jackalope/Query/QOM/PropertyExistence.php	PropertyExistence	25	pending	
-src/Jackalope/Query/QOM/PropertyValue.php	PropertyValue	20	pending	
-src/Jackalope/Query/QOM/QueryObjectModel.php	QueryObjectModel	74	pending	
-src/Jackalope/Query/QOM/QueryObjectModelFactory.php	QueryObjectModelFactory	166	pending	
-src/Jackalope/Query/QOM/QueryObjectModelSql1.php	QueryObjectModelSql1	74	pending	
-src/Jackalope/Query/QOM/SameNode.php	SameNode	25	pending	
-src/Jackalope/Query/QOM/SameNodeJoinCondition.php	SameNodeJoinCondition	26	pending	
-src/Jackalope/Query/QOM/Selector.php	Selector	20	pending	
-src/Jackalope/Query/QOM/UpperCase.php	UpperCase	15	pending	
-src/Jackalope/Query/Query.php	Query	77	pending	
-src/Jackalope/Query/QueryManager.php	QueryManager	49	pending	
-src/Jackalope/Query/QueryResult.php	QueryResult	62	pending	
-src/Jackalope/Query/Row.php	Row	124	pending	
-src/Jackalope/Query/RowIterator.php	RowIterator	51	pending	
-src/Jackalope/Query/Sql1Query.php	Sql1Query	12	pending	
-src/Jackalope/Query/SqlQuery.php	SqlQuery	12	pending	
-src/Jackalope/Query/XpathQuery.php	XpathQuery	12	pending	
-src/Jackalope/Repository.php	Repository	100	pending	
-src/Jackalope/Session.php	Session	369	pending	
-src/Jackalope/Transaction/UserTransaction.php	UserTransaction	57	pending	
-src/Jackalope/Transport/AbstractReadLoggingWrapper.php	AbstractReadLoggingWrapper	125	pending	
-src/Jackalope/Transport/AbstractReadWriteLoggingWrapper.php	AbstractReadWriteLoggingWrapper	77	pending	
-src/Jackalope/Transport/AddNodeOperation.php	AddNodeOperation	11	pending	
-src/Jackalope/Transport/BaseTransport.php	BaseTransport	28	pending	
-src/Jackalope/Transport/LockingInterface.php	LockingInterface	8	pending	
-src/Jackalope/Transport/Logging/DebugStack.php	DebugStack	49	pending	
-src/Jackalope/Transport/Logging/LoggerChain.php	LoggerChain	21	pending	
-src/Jackalope/Transport/Logging/LoggerInterface.php	LoggerInterface	6	pending	
-src/Jackalope/Transport/Logging/Psr3Logger.php	Psr3Logger	44	pending	
-src/Jackalope/Transport/MoveNodeOperation.php	MoveNodeOperation	10	pending	
-src/Jackalope/Transport/NodeTypeCndManagementInterface.php	NodeTypeCndManagementInterface	6	pending	
-src/Jackalope/Transport/NodeTypeFilterInterface.php	NodeTypeFilterInterface	6	pending	
-src/Jackalope/Transport/NodeTypeManagementInterface.php	NodeTypeManagementInterface	9	pending	
-src/Jackalope/Transport/ObservationInterface.php	ObservationInterface	10	pending	
-src/Jackalope/Transport/Operation.php	Operation	16	pending	
-src/Jackalope/Transport/PermissionInterface.php	PermissionInterface	5	pending	
-src/Jackalope/Transport/QueryInterface.php	QueryInterface	8	pending	
-src/Jackalope/Transport/RemoveNodeOperation.php	RemoveNodeOperation	11	pending	
-src/Jackalope/Transport/RemovePropertyOperation.php	RemovePropertyOperation	11	pending	
-src/Jackalope/Transport/StandardNodeTypes.php	StandardNodeTypes	3267	pending	
-src/Jackalope/Transport/TransactionInterface.php	TransactionInterface	9	pending	
-src/Jackalope/Transport/TransportInterface.php	TransportInterface	32	pending	
-src/Jackalope/Transport/VersioningInterface.php	VersioningInterface	15	pending	
-src/Jackalope/Transport/WorkspaceManagementInterface.php	WorkspaceManagementInterface	10	pending	
-src/Jackalope/Transport/WritingInterface.php	WritingInterface	27	pending	
-src/Jackalope/Validation/Exception/InvalidPathException.php	InvalidPathException	5	pending	
-src/Jackalope/Validation/Path/AbstractRegexValidator.php	AbstractRegexValidator	43	pending	
-src/Jackalope/Validation/Path/JackrabbitPathValidator.php	JackrabbitPathValidator	34	pending	
-src/Jackalope/Validation/Path/SimplePathValidator.php	SimplePathValidator	22	pending	
-src/Jackalope/Validation/PathValidatorInterface.php	PathValidatorInterface	9	pending	
-src/Jackalope/Version/Version.php	Version	89	pending	
-src/Jackalope/Version/VersionHistory.php	VersionHistory	158	pending	
-src/Jackalope/Version/VersionManager.php	VersionManager	151	pending	
-src/Jackalope/Workspace.php	Workspace	177	pending	
+.php-cs-fixer.dist.php	-	14	n/a: the configuration of a PHP code formatter, not a part of the library	
+src/Jackalope/BinaryStreamWrapper.php	BinaryStreamWrapper	95	ported	src/binary_stream_wrapper.rs
+src/Jackalope/Factory.php	Factory	33	ported	src/factory.rs
+src/Jackalope/FactoryInterface.php	FactoryInterface	5	ported	src/factory_interface.rs
+src/Jackalope/Helper.php	Helper	12	ported	src/helper.rs
+src/Jackalope/ImportExport/FilteredXMLReader.php	FilteredXMLReader	25	ported	src/import_export/filtered_xml_reader.rs
+src/Jackalope/ImportExport/ImportExport.php	ImportExport	405	ported	src/import_export/import_export.rs
+src/Jackalope/Item.php	Item	311	ported	src/item.rs
+src/Jackalope/Lock/Lock.php	Lock	99	ported	src/lock/lock.rs
+src/Jackalope/Lock/LockInfo.php	LockInfo	45	ported	src/lock/lock_info.rs
+src/Jackalope/Lock/LockManager.php	LockManager	123	ported	src/lock/lock_manager.rs
+src/Jackalope/NamespaceRegistry.php	NamespaceRegistry	128	ported	src/namespace_registry.rs
+src/Jackalope/Node.php	Node	935	ported	src/node.rs
+src/Jackalope/NodePathIterator.php	NodePathIterator	144	ported	src/node_path_iterator.rs
+src/Jackalope/NodeType/ItemDefinition.php	ItemDefinition	56	ported	src/node_type/item_definition.rs
+src/Jackalope/NodeType/NodeDefinition.php	NodeDefinition	47	ported	src/node_type/node_definition.rs
+src/Jackalope/NodeType/NodeDefinitionTemplate.php	NodeDefinitionTemplate	52	ported	src/node_type/node_definition_template.rs
+src/Jackalope/NodeType/NodeProcessor.php	NodeProcessor	254	ported	src/node_type/node_processor.rs
+src/Jackalope/NodeType/NodeType.php	NodeType	246	ported	src/node_type/node_type.rs
+src/Jackalope/NodeType/NodeTypeDefinition.php	NodeTypeDefinition	115	ported	src/node_type/node_type_definition.rs
+src/Jackalope/NodeType/NodeTypeManager.php	NodeTypeManager	212	ported	src/node_type/node_type_manager.rs
+src/Jackalope/NodeType/NodeTypeTemplate.php	NodeTypeTemplate	47	ported	src/node_type/node_type_template.rs
+src/Jackalope/NodeType/NodeTypeXmlConverter.php	NodeTypeXmlConverter	99	ported	src/node_type/node_type_xml_converter.rs
+src/Jackalope/NodeType/PropertyDefinition.php	PropertyDefinition	52	ported	src/node_type/property_definition.rs
+src/Jackalope/NodeType/PropertyDefinitionTemplate.php	PropertyDefinitionTemplate	72	ported	src/node_type/property_definition_template.rs
+src/Jackalope/NotImplementedException.php	NotImplementedException	4	ported	src/not_implemented_exception.rs
+src/Jackalope/ObjectManager.php	ObjectManager	864	ported	src/object_manager.rs
+src/Jackalope/Observation/Event.php	Event	138	ported	src/observation/event.rs
+src/Jackalope/Observation/EventFilter.php	EventFilter	140	ported	src/observation/event_filter.rs
+src/Jackalope/Observation/EventJournal.php	EventJournal	73	ported	src/observation/event_journal.rs
+src/Jackalope/Observation/ObservationManager.php	ObservationManager	52	ported	src/observation/observation_manager.rs
+src/Jackalope/Property.php	Property	422	ported	src/property.rs
+src/Jackalope/Query/NodeIterator.php	NodeIterator	69	ported	src/query/node_iterator.rs
+src/Jackalope/Query/QOM/AndConstraint.php	AndConstraint	27	ported	src/query/qom/and_constraint.rs
+src/Jackalope/Query/QOM/BindVariableValue.php	BindVariableValue	14	ported	src/query/qom/bind_variable_value.rs
+src/Jackalope/Query/QOM/ChildNodeConstraint.php	ChildNodeConstraint	25	ported	src/query/qom/child_node_constraint.rs
+src/Jackalope/Query/QOM/ChildNodeJoinCondition.php	ChildNodeJoinCondition	20	ported	src/query/qom/child_node_join_condition.rs
+src/Jackalope/Query/QOM/Column.php	Column	29	ported	src/query/qom/column.rs
+src/Jackalope/Query/QOM/ComparisonConstraint.php	ComparisonConstraint	32	ported	src/query/qom/comparison_constraint.rs
+src/Jackalope/Query/QOM/DescendantNodeConstraint.php	DescendantNodeConstraint	25	ported	src/query/qom/descendant_node_constraint.rs
+src/Jackalope/Query/QOM/DescendantNodeJoinCondition.php	DescendantNodeJoinCondition	20	ported	src/query/qom/descendant_node_join_condition.rs
+src/Jackalope/Query/QOM/EquiJoinCondition.php	EquiJoinCondition	32	ported	src/query/qom/equi_join_condition.rs
+src/Jackalope/Query/QOM/FullTextSearchConstraint.php	FullTextSearchConstraint	31	ported	src/query/qom/full_text_search_constraint.rs
+src/Jackalope/Query/QOM/FullTextSearchScore.php	FullTextSearchScore	14	ported	src/query/qom/full_text_search_score.rs
+src/Jackalope/Query/QOM/Join.php	Join	38	ported	src/query/qom/join.rs
+src/Jackalope/Query/QOM/Length.php	Length	15	ported	src/query/qom/length.rs
+src/Jackalope/Query/QOM/Literal.php	Literal	14	ported	src/query/qom/literal.rs
+src/Jackalope/Query/QOM/LowerCase.php	LowerCase	15	ported	src/query/qom/lower_case.rs
+src/Jackalope/Query/QOM/NodeLocalName.php	NodeLocalName	14	ported	src/query/qom/node_local_name.rs
+src/Jackalope/Query/QOM/NodeName.php	NodeName	14	ported	src/query/qom/node_name.rs
+src/Jackalope/Query/QOM/NotConstraint.php	NotConstraint	21	ported	src/query/qom/not_constraint.rs
+src/Jackalope/Query/QOM/OrConstraint.php	OrConstraint	27	ported	src/query/qom/or_constraint.rs
+src/Jackalope/Query/QOM/Ordering.php	Ordering	21	ported	src/query/qom/ordering.rs
+src/Jackalope/Query/QOM/PropertyExistence.php	PropertyExistence	25	ported	src/query/qom/property_existence.rs
+src/Jackalope/Query/QOM/PropertyValue.php	PropertyValue	20	ported	src/query/qom/property_value.rs
+src/Jackalope/Query/QOM/QueryObjectModel.php	QueryObjectModel	74	ported	src/query/qom/query_object_model.rs
+src/Jackalope/Query/QOM/QueryObjectModelFactory.php	QueryObjectModelFactory	166	ported	src/query/qom/query_object_model_factory.rs
+src/Jackalope/Query/QOM/QueryObjectModelSql1.php	QueryObjectModelSql1	74	ported	src/query/qom/query_object_model_sql1.rs
+src/Jackalope/Query/QOM/SameNode.php	SameNode	25	ported	src/query/qom/same_node.rs
+src/Jackalope/Query/QOM/SameNodeJoinCondition.php	SameNodeJoinCondition	26	ported	src/query/qom/same_node_join_condition.rs
+src/Jackalope/Query/QOM/Selector.php	Selector	20	ported	src/query/qom/selector.rs
+src/Jackalope/Query/QOM/UpperCase.php	UpperCase	15	ported	src/query/qom/upper_case.rs
+src/Jackalope/Query/Query.php	Query	77	ported	src/query/query.rs
+src/Jackalope/Query/QueryManager.php	QueryManager	49	ported	src/query/query_manager.rs
+src/Jackalope/Query/QueryResult.php	QueryResult	62	ported	src/query/query_result.rs
+src/Jackalope/Query/Row.php	Row	124	ported	src/query/row.rs
+src/Jackalope/Query/RowIterator.php	RowIterator	51	ported	src/query/row_iterator.rs
+src/Jackalope/Query/Sql1Query.php	Sql1Query	12	ported	src/query/sql1_query.rs
+src/Jackalope/Query/SqlQuery.php	SqlQuery	12	ported	src/query/sql_query.rs
+src/Jackalope/Query/XpathQuery.php	XpathQuery	12	ported	src/query/xpath_query.rs
+src/Jackalope/Repository.php	Repository	100	ported	src/repository.rs
+src/Jackalope/Session.php	Session	369	ported	src/session.rs
+src/Jackalope/Transaction/UserTransaction.php	UserTransaction	57	ported	src/transaction/user_transaction.rs
+src/Jackalope/Transport/AbstractReadLoggingWrapper.php	AbstractReadLoggingWrapper	125	ported	src/transport/abstract_read_logging_wrapper.rs
+src/Jackalope/Transport/AbstractReadWriteLoggingWrapper.php	AbstractReadWriteLoggingWrapper	77	ported	src/transport/abstract_read_write_logging_wrapper.rs
+src/Jackalope/Transport/AddNodeOperation.php	AddNodeOperation	11	ported	src/transport/add_node_operation.rs
+src/Jackalope/Transport/BaseTransport.php	BaseTransport	28	ported	src/transport/base_transport.rs
+src/Jackalope/Transport/LockingInterface.php	LockingInterface	8	ported	src/transport/locking_interface.rs
+src/Jackalope/Transport/Logging/DebugStack.php	DebugStack	49	ported	src/transport/logging/debug_stack.rs
+src/Jackalope/Transport/Logging/LoggerChain.php	LoggerChain	21	ported	src/transport/logging/logger_chain.rs
+src/Jackalope/Transport/Logging/LoggerInterface.php	LoggerInterface	6	ported	src/transport/logging/logger_interface.rs
+src/Jackalope/Transport/Logging/Psr3Logger.php	Psr3Logger	44	ported	src/transport/logging/psr3_logger.rs
+src/Jackalope/Transport/MoveNodeOperation.php	MoveNodeOperation	10	ported	src/transport/move_node_operation.rs
+src/Jackalope/Transport/NodeTypeCndManagementInterface.php	NodeTypeCndManagementInterface	6	ported	src/transport/node_type_cnd_management_interface.rs
+src/Jackalope/Transport/NodeTypeFilterInterface.php	NodeTypeFilterInterface	6	ported	src/transport/node_type_filter_interface.rs
+src/Jackalope/Transport/NodeTypeManagementInterface.php	NodeTypeManagementInterface	9	ported	src/transport/node_type_management_interface.rs
+src/Jackalope/Transport/ObservationInterface.php	ObservationInterface	10	ported	src/transport/observation_interface.rs
+src/Jackalope/Transport/Operation.php	Operation	16	ported	src/transport/operation.rs
+src/Jackalope/Transport/PermissionInterface.php	PermissionInterface	5	ported	src/transport/permission_interface.rs
+src/Jackalope/Transport/QueryInterface.php	QueryInterface	8	ported	src/transport/query_interface.rs
+src/Jackalope/Transport/RemoveNodeOperation.php	RemoveNodeOperation	11	ported	src/transport/remove_node_operation.rs
+src/Jackalope/Transport/RemovePropertyOperation.php	RemovePropertyOperation	11	ported	src/transport/remove_property_operation.rs
+src/Jackalope/Transport/StandardNodeTypes.php	StandardNodeTypes	3267	ported	src/transport/standard_node_types.rs
+src/Jackalope/Transport/TransactionInterface.php	TransactionInterface	9	ported	src/transport/transaction_interface.rs
+src/Jackalope/Transport/TransportInterface.php	TransportInterface	32	ported	src/transport/transport_interface.rs
+src/Jackalope/Transport/VersioningInterface.php	VersioningInterface	15	ported	src/transport/versioning_interface.rs
+src/Jackalope/Transport/WorkspaceManagementInterface.php	WorkspaceManagementInterface	10	ported	src/transport/workspace_management_interface.rs
+src/Jackalope/Transport/WritingInterface.php	WritingInterface	27	ported	src/transport/writing_interface.rs
+src/Jackalope/Validation/Exception/InvalidPathException.php	InvalidPathException	5	ported	src/validation/exception/invalid_path_exception.rs
+src/Jackalope/Validation/Path/AbstractRegexValidator.php	AbstractRegexValidator	43	ported	src/validation/path/abstract_regex_validator.rs
+src/Jackalope/Validation/Path/JackrabbitPathValidator.php	JackrabbitPathValidator	34	ported	src/validation/path/jackrabbit_path_validator.rs
+src/Jackalope/Validation/Path/SimplePathValidator.php	SimplePathValidator	22	ported	src/validation/path/simple_path_validator.rs
+src/Jackalope/Validation/PathValidatorInterface.php	PathValidatorInterface	9	ported	src/validation/path_validator_interface.rs
+src/Jackalope/Version/Version.php	Version	89	ported	src/version/version.rs
+src/Jackalope/Version/VersionHistory.php	VersionHistory	158	ported	src/version/version_history.rs
+src/Jackalope/Version/VersionManager.php	VersionManager	151	ported	src/version/version_manager.rs
+src/Jackalope/Workspace.php	Workspace	177	ported	src/workspace.rs

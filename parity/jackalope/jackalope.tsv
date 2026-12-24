@@ -1,128 +1,128 @@
 # jackalope/jackalope at 6b1d94cb0322b623ae34d69d0b564c967ddb9f15: upstream test	method	status	rust test
-tests/Jackalope/FactoryTest.php	FactoryTest::testJackalope	pending	
-tests/Jackalope/FactoryTest.php	FactoryTest::testNotexisting	pending	
-tests/Jackalope/FactoryTest.php	FactoryTest::testOutside	pending	
-tests/Jackalope/HelperTest.php	HelperTest::testDummy	pending	
-tests/Jackalope/ImportExport/ImportExportTest.php	ImportExportTest::testEscapeXmlName	pending	
-tests/Jackalope/ImportExport/ImportExportTest.php	ImportExportTest::testUnescapeXmlName	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testAccept	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetAncestor	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetAncestorRoot	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetAncestorTooDeep	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetAncestorTooLow	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetDepth	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetParent	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testGetSession	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testIsSame	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testName	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testPath	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testRemove	pending	
-tests/Jackalope/ItemTest.php	ItemTest::testRemoveRoot	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testCheckPrefix	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testCheckPrefixExpexctingNamespaceException	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testConstruct	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixExpectingNamespaceException	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixFromDefaultNamespace	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixFromUserNamespace	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixes	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUriExpectingNamespaceException	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUriFromDefaultNamespace	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUriFromUserNamespace	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUris	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testRegisterNamespace	pending	
-tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testUnregisterNamespace	pending	
-tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testArrayAccess	pending	
-tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testCount	pending	
-tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testIterator	pending	
-tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testSeek	pending	
-tests/Jackalope/NodeTest.php	NodeTest::testConstructor	pending	
-tests/Jackalope/NodeTest.php	NodeTest::testFilterNames	pending	
-tests/Jackalope/NodeTest.php	NodeTest::testNodeType	pending	
-tests/Jackalope/NodeType/ItemDefinitionTest.php	ItemDefinitionTest::testDummy	pending	
-tests/Jackalope/NodeType/NodeDefinitionTemplateTest.php	NodeDefinitionTemplateTest::testCreateNodeDefinitionTemplateEmpty	pending	
-tests/Jackalope/NodeType/NodeDefinitionTest.php	NodeDefinitionTest::testDummy	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testChildDefAutoCreated	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testChildDefMandatoryNotPresent	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testNamespaceValidation	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyAutoCreatedNoDefaults	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefMandatoryNotPresent	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefsAutoCreated	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefsAutoCreatedSkipOnUseridNotSet	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefsAutoCreatedUpdate	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyValidation	pending	
-tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyValidationOutOfRangeCharacters	pending	
-tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testCreateFromArray	pending	
-tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testCreateFromArrayFalse	pending	
-tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testCreateFromXml	pending	
-tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testInvalidNodeTypeDefinition	pending	
-tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testCountTypeClasses	pending	
-tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testGetNodeType	pending	
-tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testHasNodeType	pending	
-tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testTypeHierarchies	pending	
-tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testCreateNodeTypeTemplateEmpty	pending	
-tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testCreateNodeTypeTemplateFromDefinition	pending	
-tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testEmptyNodeTypeTemplatesMutable	pending	
-tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testEmptyPropertyDefinitionTemplatesMutable	pending	
-tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testNodeTypeTemplatesMutable	pending	
-tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testPropertyDefinitionTemplatesMutable	pending	
-tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testGetDefinedChildNodesAndNodeDefinitions	pending	
-tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testGetDefinedPropertysAndPropertyDefinition	pending	
-tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testNodeGetSuperTypesMultiple	pending	
-tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testNodeTypeMethods	pending	
-tests/Jackalope/NodeType/NodeTypeXmlConverterTest.php	NodeTypeXmlConverterTest::testConvertNtBase	pending	
-tests/Jackalope/NodeType/NodeTypeXmlConverterTest.php	NodeTypeXmlConverterTest::testConvertNtUnstructured	pending	
-tests/Jackalope/NodeType/PropertyDefinitionTemplateTest.php	PropertyDefinitionTemplateTest::testCreatePropertyDefinitionTemplateEmpty	pending	
-tests/Jackalope/NodeType/PropertyDefinitionTest.php	PropertyDefinitionTest::testCreateFromArray	pending	
-tests/Jackalope/NodeType/PropertyDefinitionTest.php	PropertyDefinitionTest::testGetDeclaringNodeType	pending	
-tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testGetNodeByPath	pending	
-tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testGetNodeTypes	pending	
-tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testRegisterUuid	pending	
-tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testRegisterUuidAlreadyMapped	pending	
-tests/Jackalope/Observation/EventFilterAbsPathTest.php	EventFilterAbsPathTest::testFilter	pending	
-tests/Jackalope/Observation/EventFilterEventTypeTest.php	EventFilterEventTypeTest::testMultipleTypeFilter	pending	
-tests/Jackalope/Observation/EventFilterEventTypeTest.php	EventFilterEventTypeTest::testNoMatchFilter	pending	
-tests/Jackalope/Observation/EventFilterEventTypeTest.php	EventFilterEventTypeTest::testSingleTypeFilter	pending	
-tests/Jackalope/Observation/EventFilterIdentifiersTest.php	EventFilterIdentifiersTest::testFilter	pending	
-tests/Jackalope/Observation/EventFilterIdentifiersTest.php	EventFilterIdentifiersTest::testNoMatchFilter	pending	
-tests/Jackalope/Observation/EventFilterNodeTypeTest.php	EventFilterNodeTypeTest::testFilterFind	pending	
-tests/Jackalope/Observation/EventFilterNodeTypeTest.php	EventFilterNodeTypeTest::testFilterFindNotType	pending	
-tests/Jackalope/Observation/EventFilterNodeTypeTest.php	EventFilterNodeTypeTest::testFilterNofind	pending	
-tests/Jackalope/Observation/EventFilterTest.php	EventFilterTest::testContainer	pending	
-tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testConstructor	pending	
-tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testFetchBuffer	pending	
-tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testIterator	pending	
-tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testSkipTo	pending	
-tests/Jackalope/PropertyTest.php	PropertyTest::testBaseConversions	pending	
-tests/Jackalope/PropertyTest.php	PropertyTest::testGetNode	pending	
-tests/Jackalope/PropertyTest.php	PropertyTest::testTypeInstances	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testAndConstraint	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testChildNode	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testDescendantNode	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testFullText	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testNotConstraint	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testOrConstraint	pending	
-tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testPropertyExistence	pending	
-tests/Jackalope/Query/QueryManagerTest.php	QueryManagerTest::testDummy	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testBindValue	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testExecute	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetBindVariableNames	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetLanguage	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStatement	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStatementSql2	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStoredQueryPath	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStoredQueryPathNotStored	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testLimit	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testOffset	pending	
-tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testStoreAsNode	pending	
-tests/Jackalope/RepositoryTest.php	RepositoryTest::testConstructor	pending	
-tests/Jackalope/SessionTest.php	SessionTest::testConstructor	pending	
-tests/Jackalope/SessionTest.php	SessionTest::testLogoutAndRegistry	pending	
-tests/Jackalope/SessionTest.php	SessionTest::testSessionRegistry	pending	
-tests/Jackalope/Validation/Path/JackrabbitPathValidatorTest.php	JackrabbitPathValidatorTest::testDestPath	pending	
-tests/Jackalope/Validation/Path/JackrabbitPathValidatorTest.php	JackrabbitPathValidatorTest::testValidateName	pending	
-tests/Jackalope/Validation/Path/JackrabbitPathValidatorTest.php	JackrabbitPathValidatorTest::testValidatePath	pending	
-tests/Jackalope/Validation/Path/SimplePathValidatorTest.php	SimplePathValidatorTest::testDestPath	pending	
-tests/Jackalope/Validation/Path/SimplePathValidatorTest.php	SimplePathValidatorTest::testValidateName	pending	
-tests/Jackalope/Validation/Path/SimplePathValidatorTest.php	SimplePathValidatorTest::testValidatePath	pending	
-tests/Jackalope/WorkspaceTest.php	WorkspaceTest::testConstructor	pending	
-tests/Jackalope/WorkspaceTest.php	WorkspaceTest::testGetNodeTypeManager	pending	
+tests/Jackalope/FactoryTest.php	FactoryTest::testJackalope	ported	tests/factory_test.rs::testJackalope
+tests/Jackalope/FactoryTest.php	FactoryTest::testNotexisting	ported	tests/factory_test.rs::testNotexisting
+tests/Jackalope/FactoryTest.php	FactoryTest::testOutside	ported	tests/factory_test.rs::testOutside
+tests/Jackalope/HelperTest.php	HelperTest::testDummy	n/a: upstream never runs it: line 9, $this->markTestSkipped('No tests for this class yet');	
+tests/Jackalope/ImportExport/ImportExportTest.php	ImportExportTest::testEscapeXmlName	ported	tests/import_export_test.rs::testEscapeXmlName
+tests/Jackalope/ImportExport/ImportExportTest.php	ImportExportTest::testUnescapeXmlName	ported	tests/import_export_test.rs::testUnescapeXmlName
+tests/Jackalope/ItemTest.php	ItemTest::testAccept	ported	tests/item_test.rs::testAccept
+tests/Jackalope/ItemTest.php	ItemTest::testGetAncestor	ported	tests/item_test.rs::testGetAncestor
+tests/Jackalope/ItemTest.php	ItemTest::testGetAncestorRoot	ported	tests/item_test.rs::testGetAncestorRoot
+tests/Jackalope/ItemTest.php	ItemTest::testGetAncestorTooDeep	ported	tests/item_test.rs::testGetAncestorTooDeep
+tests/Jackalope/ItemTest.php	ItemTest::testGetAncestorTooLow	ported	tests/item_test.rs::testGetAncestorTooLow
+tests/Jackalope/ItemTest.php	ItemTest::testGetDepth	ported	tests/item_test.rs::testGetDepth
+tests/Jackalope/ItemTest.php	ItemTest::testGetParent	ported	tests/item_test.rs::testGetParent
+tests/Jackalope/ItemTest.php	ItemTest::testGetSession	ported	tests/item_test.rs::testGetSession
+tests/Jackalope/ItemTest.php	ItemTest::testIsSame	n/a: upstream never runs it: line 132, $this->markTestSkipped('TODO: do some mean stuff');	
+tests/Jackalope/ItemTest.php	ItemTest::testName	ported	tests/item_test.rs::testName
+tests/Jackalope/ItemTest.php	ItemTest::testPath	ported	tests/item_test.rs::testPath
+tests/Jackalope/ItemTest.php	ItemTest::testRemove	ported	tests/item_test.rs::testRemove
+tests/Jackalope/ItemTest.php	ItemTest::testRemoveRoot	ported	tests/item_test.rs::testRemoveRoot
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testCheckPrefix	ported	tests/namespace_registry_test.rs::testCheckPrefix
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testCheckPrefixExpexctingNamespaceException	ported	tests/namespace_registry_test.rs::testCheckPrefixExpexctingNamespaceException
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testConstruct	ported	tests/namespace_registry_test.rs::testConstruct
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixExpectingNamespaceException	ported	tests/namespace_registry_test.rs::testGetPrefixExpectingNamespaceException
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixFromDefaultNamespace	ported	tests/namespace_registry_test.rs::testGetPrefixFromDefaultNamespace
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixFromUserNamespace	ported	tests/namespace_registry_test.rs::testGetPrefixFromUserNamespace
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetPrefixes	ported	tests/namespace_registry_test.rs::testGetPrefixes
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUriExpectingNamespaceException	ported	tests/namespace_registry_test.rs::testGetUriExpectingNamespaceException
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUriFromDefaultNamespace	ported	tests/namespace_registry_test.rs::testGetUriFromDefaultNamespace
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUriFromUserNamespace	ported	tests/namespace_registry_test.rs::testGetUriFromUserNamespace
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testGetUris	ported	tests/namespace_registry_test.rs::testGetUris
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testRegisterNamespace	n/a: upstream never runs it: line 82, $this->markTestIncomplete('Write operations are currently not supported.');	
+tests/Jackalope/NamespaceRegistryTest.php	NamespaceRegistryTest::testUnregisterNamespace	n/a: upstream never runs it: line 92, $this->markTestIncomplete('Write operations are currently not supported.');	
+tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testArrayAccess	ported	tests/node_path_iterator_test.rs::testArrayAccess
+tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testCount	ported	tests/node_path_iterator_test.rs::testCount
+tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testIterator	ported	tests/node_path_iterator_test.rs::testIterator
+tests/Jackalope/NodePathIteratorTest.php	NodePathIteratorTest::testSeek	ported	tests/node_path_iterator_test.rs::testSeek
+tests/Jackalope/NodeTest.php	NodeTest::testConstructor	ported	tests/node_test.rs::testConstructor
+tests/Jackalope/NodeTest.php	NodeTest::testFilterNames	ported	tests/node_test.rs::testFilterNames
+tests/Jackalope/NodeTest.php	NodeTest::testNodeType	ported	tests/node_test.rs::testNodeType
+tests/Jackalope/NodeType/ItemDefinitionTest.php	ItemDefinitionTest::testDummy	n/a: upstream never runs it: line 11, $this->markTestSkipped('No tests for this class yet');	
+tests/Jackalope/NodeType/NodeDefinitionTemplateTest.php	NodeDefinitionTemplateTest::testCreateNodeDefinitionTemplateEmpty	ported	tests/node_type_node_definition_template_test.rs::testCreateNodeDefinitionTemplateEmpty
+tests/Jackalope/NodeType/NodeDefinitionTest.php	NodeDefinitionTest::testDummy	n/a: upstream never runs it: line 11, $this->markTestSkipped('No tests for this class yet');	
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testChildDefAutoCreated	ported	tests/node_type_node_processor_test.rs::testChildDefAutoCreated
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testChildDefMandatoryNotPresent	ported	tests/node_type_node_processor_test.rs::testChildDefMandatoryNotPresent
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testNamespaceValidation	ported	tests/node_type_node_processor_test.rs::testNamespaceValidation
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyAutoCreatedNoDefaults	ported	tests/node_type_node_processor_test.rs::testPropertyAutoCreatedNoDefaults
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefMandatoryNotPresent	ported	tests/node_type_node_processor_test.rs::testPropertyDefMandatoryNotPresent
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefsAutoCreated	ported	tests/node_type_node_processor_test.rs::testPropertyDefsAutoCreated
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefsAutoCreatedSkipOnUseridNotSet	ported	tests/node_type_node_processor_test.rs::testPropertyDefsAutoCreatedSkipOnUseridNotSet
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyDefsAutoCreatedUpdate	ported	tests/node_type_node_processor_test.rs::testPropertyDefsAutoCreatedUpdate
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyValidation	ported	tests/node_type_node_processor_test.rs::testPropertyValidation
+tests/Jackalope/NodeType/NodeProcessorTest.php	NodeProcessorTest::testPropertyValidationOutOfRangeCharacters	ported	tests/node_type_node_processor_test.rs::testPropertyValidationOutOfRangeCharacters
+tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testCreateFromArray	ported	tests/node_type_node_type_definition_test.rs::testCreateFromArray
+tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testCreateFromArrayFalse	ported	tests/node_type_node_type_definition_test.rs::testCreateFromArrayFalse
+tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testCreateFromXml	ported	tests/node_type_node_type_definition_test.rs::testCreateFromXml
+tests/Jackalope/NodeType/NodeTypeDefinitionTest.php	NodeTypeDefinitionTest::testInvalidNodeTypeDefinition	n/a: gives a stdClass to createNodeTypeTemplate(); the type of the parameter in Rust makes this impossible	
+tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testCountTypeClasses	ported	tests/node_type_node_type_manager_test.rs::testCountTypeClasses
+tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testGetNodeType	ported	tests/node_type_node_type_manager_test.rs::testGetNodeType
+tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testHasNodeType	ported	tests/node_type_node_type_manager_test.rs::testHasNodeType
+tests/Jackalope/NodeType/NodeTypeManagerTest.php	NodeTypeManagerTest::testTypeHierarchies	ported	tests/node_type_node_type_manager_test.rs::testTypeHierarchies
+tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testCreateNodeTypeTemplateEmpty	ported	tests/node_type_node_type_template_test.rs::testCreateNodeTypeTemplateEmpty
+tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testCreateNodeTypeTemplateFromDefinition	ported	tests/node_type_node_type_template_test.rs::testCreateNodeTypeTemplateFromDefinition
+tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testEmptyNodeTypeTemplatesMutable	ported	tests/node_type_node_type_template_test.rs::testEmptyNodeTypeTemplatesMutable
+tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testEmptyPropertyDefinitionTemplatesMutable	ported	tests/node_type_node_type_template_test.rs::testEmptyPropertyDefinitionTemplatesMutable
+tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testNodeTypeTemplatesMutable	ported	tests/node_type_node_type_template_test.rs::testNodeTypeTemplatesMutable
+tests/Jackalope/NodeType/NodeTypeTemplateTest.php	NodeTypeTemplateTest::testPropertyDefinitionTemplatesMutable	ported	tests/node_type_node_type_template_test.rs::testPropertyDefinitionTemplatesMutable
+tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testGetDefinedChildNodesAndNodeDefinitions	ported	tests/node_type_node_type_test.rs::testGetDefinedChildNodesAndNodeDefinitions
+tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testGetDefinedPropertysAndPropertyDefinition	ported	tests/node_type_node_type_test.rs::testGetDefinedPropertysAndPropertyDefinition
+tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testNodeGetSuperTypesMultiple	ported	tests/node_type_node_type_test.rs::testNodeGetSuperTypesMultiple
+tests/Jackalope/NodeType/NodeTypeTest.php	NodeTypeTest::testNodeTypeMethods	ported	tests/node_type_node_type_test.rs::testNodeTypeMethods
+tests/Jackalope/NodeType/NodeTypeXmlConverterTest.php	NodeTypeXmlConverterTest::testConvertNtBase	ported	tests/node_type_node_type_xml_converter_test.rs::testConvertNtBase
+tests/Jackalope/NodeType/NodeTypeXmlConverterTest.php	NodeTypeXmlConverterTest::testConvertNtUnstructured	ported	tests/node_type_node_type_xml_converter_test.rs::testConvertNtUnstructured
+tests/Jackalope/NodeType/PropertyDefinitionTemplateTest.php	PropertyDefinitionTemplateTest::testCreatePropertyDefinitionTemplateEmpty	ported	tests/node_type_property_definition_template_test.rs::testCreatePropertyDefinitionTemplateEmpty
+tests/Jackalope/NodeType/PropertyDefinitionTest.php	PropertyDefinitionTest::testCreateFromArray	ported	tests/node_type_property_definition_test.rs::testCreateFromArray
+tests/Jackalope/NodeType/PropertyDefinitionTest.php	PropertyDefinitionTest::testGetDeclaringNodeType	ported	tests/node_type_property_definition_test.rs::testGetDeclaringNodeType
+tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testGetNodeByPath	ported	tests/object_manager_test.rs::testGetNodeByPath
+tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testGetNodeTypes	ported	tests/object_manager_test.rs::testGetNodeTypes
+tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testRegisterUuid	ported	tests/object_manager_test.rs::testRegisterUuid
+tests/Jackalope/ObjectManagerTest.php	ObjectManagerTest::testRegisterUuidAlreadyMapped	ported	tests/object_manager_test.rs::testRegisterUuidAlreadyMapped
+tests/Jackalope/Observation/EventFilterAbsPathTest.php	EventFilterAbsPathTest::testFilter	ported	tests/observation_event_filter_abs_path_test.rs::testFilter
+tests/Jackalope/Observation/EventFilterEventTypeTest.php	EventFilterEventTypeTest::testMultipleTypeFilter	ported	tests/observation_event_filter_event_type_test.rs::testMultipleTypeFilter
+tests/Jackalope/Observation/EventFilterEventTypeTest.php	EventFilterEventTypeTest::testNoMatchFilter	ported	tests/observation_event_filter_event_type_test.rs::testNoMatchFilter
+tests/Jackalope/Observation/EventFilterEventTypeTest.php	EventFilterEventTypeTest::testSingleTypeFilter	ported	tests/observation_event_filter_event_type_test.rs::testSingleTypeFilter
+tests/Jackalope/Observation/EventFilterIdentifiersTest.php	EventFilterIdentifiersTest::testFilter	ported	tests/observation_event_filter_identifiers_test.rs::testFilter
+tests/Jackalope/Observation/EventFilterIdentifiersTest.php	EventFilterIdentifiersTest::testNoMatchFilter	ported	tests/observation_event_filter_identifiers_test.rs::testNoMatchFilter
+tests/Jackalope/Observation/EventFilterNodeTypeTest.php	EventFilterNodeTypeTest::testFilterFind	ported	tests/observation_event_filter_node_type_test.rs::testFilterFind
+tests/Jackalope/Observation/EventFilterNodeTypeTest.php	EventFilterNodeTypeTest::testFilterFindNotType	ported	tests/observation_event_filter_node_type_test.rs::testFilterFindNotType
+tests/Jackalope/Observation/EventFilterNodeTypeTest.php	EventFilterNodeTypeTest::testFilterNofind	ported	tests/observation_event_filter_node_type_test.rs::testFilterNofind
+tests/Jackalope/Observation/EventFilterTest.php	EventFilterTest::testContainer	ported	tests/observation_event_filter_test.rs::testContainer
+tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testConstructor	ported	tests/observation_event_journal_test.rs::testConstructor
+tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testFetchBuffer	ported	tests/observation_event_journal_test.rs::testFetchBuffer
+tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testIterator	ported	tests/observation_event_journal_test.rs::testIterator
+tests/Jackalope/Observation/EventJournalTest.php	EventJournalTest::testSkipTo	ported	tests/observation_event_journal_test.rs::testSkipTo
+tests/Jackalope/PropertyTest.php	PropertyTest::testBaseConversions	n/a: upstream never runs it: line 114, $this->markTestSkipped('Port this over to test property types and the helper type conversions');	
+tests/Jackalope/PropertyTest.php	PropertyTest::testGetNode	ported	tests/property_test.rs::testGetNode
+tests/Jackalope/PropertyTest.php	PropertyTest::testTypeInstances	n/a: upstream never runs it: line 77, $this->markTestSkipped('Port this over to test property types and the helper type conversions');	
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testAndConstraint	ported	tests/query_qom_to_sql1_query_converter_test.rs::testAndConstraint
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testChildNode	ported	tests/query_qom_to_sql1_query_converter_test.rs::testChildNode
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testDescendantNode	ported	tests/query_qom_to_sql1_query_converter_test.rs::testDescendantNode
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testFullText	ported	tests/query_qom_to_sql1_query_converter_test.rs::testFullText
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testNotConstraint	ported	tests/query_qom_to_sql1_query_converter_test.rs::testNotConstraint
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testOrConstraint	ported	tests/query_qom_to_sql1_query_converter_test.rs::testOrConstraint
+tests/Jackalope/Query/QOM/QomToSql1QueryConverterTest.php	QomToSql1QueryConverterTest::testPropertyExistence	ported	tests/query_qom_to_sql1_query_converter_test.rs::testPropertyExistence
+tests/Jackalope/Query/QueryManagerTest.php	QueryManagerTest::testDummy	n/a: upstream never runs it: line 11, $this->markTestSkipped('No tests for this class yet');	
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testBindValue	n/a: upstream never runs it: line 34, $this->markTestSkipped('TODO: implement');	
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testExecute	ported	tests/query_sql_query_test.rs::testExecute
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetBindVariableNames	n/a: upstream never runs it: line 70, $this->markTestSkipped('TODO: implement');	
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetLanguage	ported	tests/query_sql_query_test.rs::testGetLanguage
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStatement	ported	tests/query_sql_query_test.rs::testGetStatement
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStatementSql2	ported	tests/query_sql_query_test.rs::testGetStatementSql2
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStoredQueryPath	ported	tests/query_sql_query_test.rs::testGetStoredQueryPath
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testGetStoredQueryPathNotStored	ported	tests/query_sql_query_test.rs::testGetStoredQueryPathNotStored
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testLimit	ported	tests/query_sql_query_test.rs::testLimit
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testOffset	ported	tests/query_sql_query_test.rs::testOffset
+tests/Jackalope/Query/SqlQueryTest.php	SqlQueryTest::testStoreAsNode	n/a: upstream never runs it: line 121, $this->markTestSkipped('TODO: implement feature');	
+tests/Jackalope/RepositoryTest.php	RepositoryTest::testConstructor	ported	tests/repository_test.rs::testConstructor
+tests/Jackalope/SessionTest.php	SessionTest::testConstructor	ported	tests/session_test.rs::testConstructor
+tests/Jackalope/SessionTest.php	SessionTest::testLogoutAndRegistry	ported	tests/session_test.rs::testLogoutAndRegistry
+tests/Jackalope/SessionTest.php	SessionTest::testSessionRegistry	ported	tests/session_test.rs::testSessionRegistry
+tests/Jackalope/Validation/Path/JackrabbitPathValidatorTest.php	JackrabbitPathValidatorTest::testDestPath	ported	tests/validation_jackrabbit_path_validator_test.rs::testDestPath
+tests/Jackalope/Validation/Path/JackrabbitPathValidatorTest.php	JackrabbitPathValidatorTest::testValidateName	ported	tests/validation_jackrabbit_path_validator_test.rs::testValidateName
+tests/Jackalope/Validation/Path/JackrabbitPathValidatorTest.php	JackrabbitPathValidatorTest::testValidatePath	ported	tests/validation_jackrabbit_path_validator_test.rs::testValidatePath
+tests/Jackalope/Validation/Path/SimplePathValidatorTest.php	SimplePathValidatorTest::testDestPath	ported	tests/validation_simple_path_validator_test.rs::testDestPath
+tests/Jackalope/Validation/Path/SimplePathValidatorTest.php	SimplePathValidatorTest::testValidateName	ported	tests/validation_simple_path_validator_test.rs::testValidateName
+tests/Jackalope/Validation/Path/SimplePathValidatorTest.php	SimplePathValidatorTest::testValidatePath	ported	tests/validation_simple_path_validator_test.rs::testValidatePath
+tests/Jackalope/WorkspaceTest.php	WorkspaceTest::testConstructor	ported	tests/workspace_test.rs::testConstructor
+tests/Jackalope/WorkspaceTest.php	WorkspaceTest::testGetNodeTypeManager	ported	tests/workspace_test.rs::testGetNodeTypeManager
