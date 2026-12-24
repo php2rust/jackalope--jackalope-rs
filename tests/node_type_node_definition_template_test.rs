@@ -1,7 +1,7 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/NodeType/NodeDefinitionTemplateTest.php
 
-use php2rust_phpcr::node_type::NodeTypeManagerInterface;
-use php2rust_phpcr::version::OnParentVersionAction;
+use php2rs_phpcr_phpcr::node_type::NodeTypeManagerInterface;
+use php2rs_phpcr_phpcr::version::OnParentVersionAction;
 
 use crate::support::node_type_manager;
 

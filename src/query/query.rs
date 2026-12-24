@@ -2,11 +2,11 @@
 
 use std::sync::{Arc, Mutex};
 
-use php_value::{Thrown, Value};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::query::qom::QueryObjectModelInterface;
-use php2rust_phpcr::query::{QueryInterface, QueryResultInterface};
-use php2rust_phpcr::{ExceptionClass, ItemNotFoundException, RepositoryException};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::query::qom::QueryObjectModelInterface;
+use php2rs_phpcr_phpcr::query::{QueryInterface, QueryResultInterface};
+use php2rs_phpcr_phpcr::{ExceptionClass, ItemNotFoundException, RepositoryException};
 
 use crate::transport::undefined_method;
 use crate::{FactoryInterface, ObjectManager};
@@ -131,60 +131,60 @@ impl QueryData {
 /// are not known.
 macro_rules! forward_query {
     ($class:ty, $language:expr, $statement:expr, $variables:expr) => {
-        impl php2rust_phpcr::query::QueryInterface for $class {
+        impl php2rs_phpcr_phpcr::query::QueryInterface for $class {
             fn bind_value(
                 &self,
                 _var_name: &str,
-                _value: &php_value::Value,
-            ) -> Result<(), php_value::Thrown> {
+                _value: &php2rs_compatibility_tools::value::Value,
+            ) -> Result<(), php2rs_compatibility_tools::value::Thrown> {
                 Err($crate::query::qom::not_implemented())
             }
 
             fn execute(
                 &self,
             ) -> Result<
-                std::sync::Arc<dyn php2rust_phpcr::query::QueryResultInterface>,
-                php_value::Thrown,
+                std::sync::Arc<dyn php2rs_phpcr_phpcr::query::QueryResultInterface>,
+                php2rs_compatibility_tools::value::Thrown,
             > {
                 $crate::query::Query::data(self).execute(self)
             }
 
-            fn cancel(&self) -> Result<bool, php_value::Thrown> {
+            fn cancel(&self) -> Result<bool, php2rs_compatibility_tools::value::Thrown> {
                 Ok(false)
             }
 
-            fn get_bind_variable_names(&self) -> Result<Vec<String>, php_value::Thrown> {
+            fn get_bind_variable_names(&self) -> Result<Vec<String>, php2rs_compatibility_tools::value::Thrown> {
                 Err($variables())
             }
 
-            fn set_limit(&self, limit: i64) -> Result<(), php_value::Thrown> {
+            fn set_limit(&self, limit: i64) -> Result<(), php2rs_compatibility_tools::value::Thrown> {
                 $crate::query::Query::data(self).set_limit(limit);
                 Ok(())
             }
 
-            fn set_offset(&self, offset: i64) -> Result<(), php_value::Thrown> {
+            fn set_offset(&self, offset: i64) -> Result<(), php2rs_compatibility_tools::value::Thrown> {
                 $crate::query::Query::data(self).set_offset(offset);
                 Ok(())
             }
 
-            fn get_statement(&self) -> Result<String, php_value::Thrown> {
+            fn get_statement(&self) -> Result<String, php2rs_compatibility_tools::value::Thrown> {
                 $statement(self)
             }
 
-            fn get_language(&self) -> Result<String, php_value::Thrown> {
+            fn get_language(&self) -> Result<String, php2rs_compatibility_tools::value::Thrown> {
                 Ok($language.to_owned())
             }
 
-            fn get_stored_query_path(&self) -> Result<Option<String>, php_value::Thrown> {
+            fn get_stored_query_path(&self) -> Result<Option<String>, php2rs_compatibility_tools::value::Thrown> {
                 $crate::query::Query::data(self).stored_query_path()
             }
 
             fn store_as_node(
                 &self,
                 _abs_path: &str,
-            ) -> Result<std::sync::Arc<dyn php2rust_phpcr::NodeInterface>, php_value::Thrown> {
+            ) -> Result<std::sync::Arc<dyn php2rs_phpcr_phpcr::NodeInterface>, php2rs_compatibility_tools::value::Thrown> {
                 Err(
-                    <php2rust_phpcr::UnsupportedRepositoryOperationException as php2rust_phpcr::ExceptionClass>::thrown(
+                    <php2rs_phpcr_phpcr::UnsupportedRepositoryOperationException as php2rs_phpcr_phpcr::ExceptionClass>::thrown(
                         "Not implemented: Write",
                     ),
                 )

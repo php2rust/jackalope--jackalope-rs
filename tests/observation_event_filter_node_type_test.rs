@@ -3,9 +3,9 @@
 use std::sync::Arc;
 
 use mockall::predicate::eq;
-use php2rust_phpcr::mocks::MockNode;
-use php2rust_phpcr::observation::EventFilterInterface;
-use php2rust_phpcr::{ExceptionClass, Item, PathNotFoundException};
+use php2rs_phpcr_phpcr::mocks::MockNode;
+use php2rs_phpcr_phpcr::observation::EventFilterInterface;
+use php2rs_phpcr_phpcr::{ExceptionClass, Item, PathNotFoundException};
 
 use crate::observation_support::{event, filter_with};
 use crate::support::strings;

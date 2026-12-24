@@ -6,28 +6,28 @@
 
 use std::sync::Arc;
 
-use php_value::datetime::DateTime;
-use php_value::numeric::var_export_float;
-use php_value::stream::{Resource, stream_get_contents};
-use php_value::{Key, PhpArray, PhpString, Thrown, Value};
-use php2rust_jackalope::{Repository, Session};
-use php2rust_phpcr::lock::{LockInfoInterface, LockInterface, LockManagerInterface};
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::datetime::DateTime;
+use php2rs_compatibility_tools::value::numeric::var_export_float;
+use php2rs_compatibility_tools::value::stream::{Resource, stream_get_contents};
+use php2rs_compatibility_tools::value::{Key, PhpArray, PhpString, Thrown, Value};
+use php2rs_jackalope_jackalope::{Repository, Session};
+use php2rs_phpcr_phpcr::lock::{LockInfoInterface, LockInterface, LockManagerInterface};
+use php2rs_phpcr_phpcr::node_type::{
     ItemDefinitionInterface, NodeTypeDefinitionInterface, NodeTypeInterface,
     NodeTypeManagerInterface, NodeTypeTemplateInterface,
 };
-use php2rust_phpcr::observation::{
+use php2rs_phpcr_phpcr::observation::{
     EventFilterInterface, EventInterface, EventJournalInterface, ObservationManagerInterface,
 };
-use php2rust_phpcr::query::{
+use php2rs_phpcr_phpcr::query::{
     Prefetch, QueryInterface, QueryManagerInterface, QueryResultInterface, RowInterface,
 };
-use php2rust_phpcr::transaction::UserTransactionInterface;
-use php2rust_phpcr::version::{
+use php2rs_phpcr_phpcr::transaction::UserTransactionInterface;
+use php2rs_phpcr_phpcr::version::{
     MergeSource, VersionHistoryInterface, VersionInterface, VersionManagerInterface,
     VersionSelector,
 };
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::{
     Filter, Item, ItemInterface, ItemVisitorInterface, Iter, NamespaceRegistryInterface,
     NodeInterface, OneOrMany, PropertyInterface, RepositoryInterface, SessionInterface,
     WorkspaceInterface, node_of, node_value, property_of,

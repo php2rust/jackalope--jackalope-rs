@@ -2,7 +2,7 @@
 
 use std::fmt;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// Checks whether paths and names are valid.
 ///

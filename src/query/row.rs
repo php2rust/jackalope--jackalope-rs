@@ -3,10 +3,10 @@
 use std::sync::Arc;
 
 use indexmap::IndexMap;
-use php_value::numeric::float_cast;
-use php_value::{Key, PhpArray, Thrown, Value};
-use php2rust_phpcr::query::RowInterface;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::numeric::float_cast;
+use php2rs_compatibility_tools::value::{Key, PhpArray, Thrown, Value};
+use php2rs_phpcr_phpcr::query::RowInterface;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, ItemNotFoundException, NamedIter, NodeInterface, RepositoryException,
     named_items,
 };

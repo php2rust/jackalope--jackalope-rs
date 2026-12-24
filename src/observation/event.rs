@@ -3,15 +3,15 @@
 use std::sync::{Arc, Mutex, MutexGuard};
 
 use indexmap::IndexSet;
-use php_value::url::urldecode;
-use php_value::{Key, PhpArray, Thrown, Value};
-use php2rust_phpcr::node_type::{NodeTypeInterface, NodeTypeManagerInterface};
-use php2rust_phpcr::observation::EventInterface;
-use php2rust_phpcr::observation::event_interface::{
+use php2rs_compatibility_tools::value::url::urldecode;
+use php2rs_compatibility_tools::value::{Key, PhpArray, Thrown, Value};
+use php2rs_phpcr_phpcr::node_type::{NodeTypeInterface, NodeTypeManagerInterface};
+use php2rs_phpcr_phpcr::observation::EventInterface;
+use php2rs_phpcr_phpcr::observation::event_interface::{
     NODE_ADDED, NODE_MOVED, NODE_REMOVED, PROPERTY_ADDED, PROPERTY_CHANGED, PROPERTY_REMOVED,
 };
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{ExceptionClass, RepositoryException};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{ExceptionClass, RepositoryException};
 
 use crate::NotImplementedException;
 use crate::support::uninitialized;
@@ -64,7 +64,7 @@ impl Event {
     }
 
     /// Sets the type: one of the numbers of
-    /// [`event_interface`](php2rust_phpcr::observation::event_interface).
+    /// [`event_interface`](php2rs_phpcr_phpcr::observation::event_interface).
     pub fn set_type(&self, r#type: i64) {
         self.data().r#type = Some(r#type);
     }

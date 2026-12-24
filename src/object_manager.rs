@@ -6,18 +6,18 @@ use std::mem;
 use std::sync::{Arc, Mutex, MutexGuard, Weak};
 
 use indexmap::IndexMap;
-use php_value::Thrown;
-use php_value::stream::Resource;
-use php2rust_phpcr::node_type::NodeTypeDefinitionInterface;
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_compatibility_tools::value::stream::Resource;
+use php2rs_phpcr_phpcr::node_type::NodeTypeDefinitionInterface;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, Filter, Item as PhpcrItem, ItemExistsException, ItemInterface,
     ItemNotFoundException, NodeInterface, OneOrMany, PathNotFoundException, PropertyInterface,
     RepositoryException, SessionInterface, UnsupportedRepositoryOperationException,
 };
-use php2rust_phpcr_utils::PathHelper;
-use php2rust_phpcr_utils::cnd::parser::CndParser;
-use php2rust_phpcr_utils::cnd::writer::CndWriter;
+use php2rs_phpcr_phpcr_utils::PathHelper;
+use php2rs_phpcr_phpcr_utils::cnd::parser::CndParser;
+use php2rs_phpcr_phpcr_utils::cnd::writer::CndWriter;
 
 use crate::item::{self, Item};
 use crate::node_path_iterator::NodesByPath;

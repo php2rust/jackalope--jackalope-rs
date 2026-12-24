@@ -2,8 +2,8 @@
 
 use std::sync::{Arc, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::node_type::{
     ItemDefinitionInterface, NodeDefinitionInterface, NodeTypeInterface, NodeTypeManagerInterface,
 };
 

@@ -2,7 +2,7 @@
 
 use std::sync::LazyLock;
 
-use php2rust_regex::Pcre;
+use php2rs_compatibility_tools::regex::Pcre;
 
 use crate::validation::AbstractRegexValidator;
 

@@ -10,31 +10,31 @@ use std::sync::{Arc, Mutex, Weak};
 use std::time::{SystemTime, UNIX_EPOCH};
 
 use indexmap::IndexMap;
-use php_value::stream::{Resource, stream_get_contents, temp_stream};
-use php_value::{PhpArray, Thrown, Value};
-use php2rust_jackalope::lock::Lock;
-use php2rust_jackalope::node_type::{
+use php2rs_compatibility_tools::value::stream::{Resource, stream_get_contents, temp_stream};
+use php2rs_compatibility_tools::value::{PhpArray, Thrown, Value};
+use php2rs_jackalope_jackalope::lock::Lock;
+use php2rs_jackalope_jackalope::node_type::{
     NodeProcessor, NodeTypeData, NodeTypeManager, NodeTypeXmlConverter,
 };
-use php2rust_jackalope::observation::{Event, EventFilter};
-use php2rust_jackalope::query::{Query, RawRow};
-use php2rust_jackalope::transport::{
+use php2rs_jackalope_jackalope::observation::{Event, EventFilter};
+use php2rs_jackalope_jackalope::query::{Query, RawRow};
+use php2rs_jackalope_jackalope::transport::{
     AddNodeOperation, BaseTransport, LockingInterface, MoveNodeOperation,
     NodeTypeManagementInterface, ObservationInterface, OptionalInterfaces, PermissionInterface,
     QueryInterface, RemoveNodeOperation, RemovePropertyOperation, TransactionInterface,
     TransportInterface, VersioningInterface, WorkspaceManagementInterface, WritingInterface,
 };
-use php2rust_jackalope::{Item as _, Node, RawNode};
-use php2rust_phpcr::lock::LockException;
-use php2rust_phpcr::node_type::{NoSuchNodeTypeException, NodeTypeDefinitionInterface};
-use php2rust_phpcr::observation::{EventFilterInterface, EventInterface};
-use php2rust_phpcr::version::VersionException;
-use php2rust_phpcr::{
+use php2rs_jackalope_jackalope::{Item as _, Node, RawNode};
+use php2rs_phpcr_phpcr::lock::LockException;
+use php2rs_phpcr_phpcr::node_type::{NoSuchNodeTypeException, NodeTypeDefinitionInterface};
+use php2rs_phpcr_phpcr::observation::{EventFilterInterface, EventInterface};
+use php2rs_phpcr_phpcr::version::VersionException;
+use php2rs_phpcr_phpcr::{
     CredentialsInterface, ExceptionClass, ItemInterface, ItemNotFoundException, Iter,
     LoginException, NoSuchWorkspaceException, NodeInterface, OneOrMany, PathNotFoundException,
     PropertyInterface, PropertyType, SessionInterface, items,
 };
-use php2rust_phpcr_utils::PathHelper;
+use php2rs_phpcr_phpcr_utils::PathHelper;
 
 use crate::scenario_support::{Show, show_all};
 use crate::support::{strings, xml};

@@ -2,7 +2,7 @@
 
 use std::sync::Arc;
 
-use php2rust_phpcr::query::qom::{DynamicOperandInterface, OrderingInterface};
+use php2rs_phpcr_phpcr::query::qom::{DynamicOperandInterface, OrderingInterface};
 
 /// The order of the query result by one operand.
 #[derive(Debug, Clone)]

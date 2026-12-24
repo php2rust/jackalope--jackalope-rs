@@ -2,8 +2,8 @@
 
 use std::sync::Arc;
 
-use php2rust_jackalope::{Node, RawNode};
-use php2rust_phpcr::{Filter, ItemInterface, NodeInterface};
+use php2rs_jackalope_jackalope::{Node, RawNode};
+use php2rs_phpcr_phpcr::{Filter, ItemInterface, NodeInterface};
 
 use crate::support::{Fixture, root_node, same, strings};
 

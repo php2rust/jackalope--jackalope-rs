@@ -2,7 +2,7 @@
 
 use std::fmt;
 
-use php_value::PhpArray;
+use php2rs_compatibility_tools::value::PhpArray;
 
 /// Gets the calls to a transport.
 pub trait LoggerInterface: fmt::Debug + Send + Sync {

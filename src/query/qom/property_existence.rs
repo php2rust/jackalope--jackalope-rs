@@ -1,6 +1,8 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/PropertyExistence.php
 
-use php2rust_phpcr::query::qom::{ConstraintInterface, ConstraintKind, PropertyExistenceInterface};
+use php2rs_phpcr_phpcr::query::qom::{
+    ConstraintInterface, ConstraintKind, PropertyExistenceInterface,
+};
 
 /// The node has a property.
 #[derive(Debug, Clone)]

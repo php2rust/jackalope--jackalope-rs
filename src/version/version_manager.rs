@@ -2,16 +2,16 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::version::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::version::{
     MergeSource, VersionHistoryInterface, VersionInterface, VersionManagerInterface,
     VersionSelector,
 };
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::{
     ExceptionClass, InvalidItemStateException, ItemInterface, NamedIter, NodeInterface,
     PathNotFoundException, UnsupportedRepositoryOperationException,
 };
-use php2rust_phpcr_utils::PathHelper;
+use php2rs_phpcr_phpcr_utils::PathHelper;
 
 use crate::item::{self, Item};
 use crate::{Node, NodeClass, NotImplementedException, ObjectManager};

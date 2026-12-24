@@ -4,10 +4,12 @@ use std::any::Any;
 use std::sync::{Arc, Mutex, Weak};
 
 use indexmap::IndexMap;
-use php_value::Thrown;
-use php2rust_phpcr::lock::{LockException, LockInfoInterface, LockInterface, LockManagerInterface};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::lock::{
+    LockException, LockInfoInterface, LockInterface, LockManagerInterface,
+};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, InvalidItemStateException, Iter, NodeInterface, PathNotFoundException,
     SessionInterface, items,
 };

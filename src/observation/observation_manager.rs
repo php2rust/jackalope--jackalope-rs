@@ -2,12 +2,12 @@
 
 use std::sync::{Arc, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::observation::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::observation::{
     EventFilterInterface, EventJournalInterface, EventListenerInterface,
     ObservationManagerInterface,
 };
-use php2rust_phpcr::{ExceptionClass, Iter, SessionInterface};
+use php2rs_phpcr_phpcr::{ExceptionClass, Iter, SessionInterface};
 
 use crate::support::alive;
 use crate::transport::{TransportInterface, undefined_method};

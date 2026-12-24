@@ -8,21 +8,21 @@ use std::fmt::Debug;
 use std::ops::Deref;
 use std::sync::{Arc, Mutex, Weak};
 
-use php_value::stream::Resource;
-use php_value::{PhpArray, Thrown, Value};
-use php2rust_dom::{Document, LoadOptions, load_xml};
-use php2rust_jackalope::node_type::{NodeTypeData, NodeTypeManager, NodeTypeXmlConverter};
-use php2rust_jackalope::query::{Query, RawRow};
-use php2rust_jackalope::transport::{
+use php2rs_compatibility_tools::dom::{Document, LoadOptions, load_xml};
+use php2rs_compatibility_tools::value::stream::Resource;
+use php2rs_compatibility_tools::value::{PhpArray, Thrown, Value};
+use php2rs_jackalope_jackalope::node_type::{NodeTypeData, NodeTypeManager, NodeTypeXmlConverter};
+use php2rs_jackalope_jackalope::query::{Query, RawRow};
+use php2rs_jackalope_jackalope::transport::{
     ObservationInterface, OptionalInterfaces, QueryInterface, TransportInterface, WritingInterface,
 };
-use php2rust_jackalope::{Factory, FactoryInterface, ObjectManager, RawNode, repository};
-use php2rust_phpcr::mocks::{
+use php2rs_jackalope_jackalope::{Factory, FactoryInterface, ObjectManager, RawNode, repository};
+use php2rs_phpcr_phpcr::mocks::{
     MockNamespaceRegistry, MockNodeType, MockNodeTypeManager, MockRepository, MockSession,
     MockUserTransaction, MockWorkspace,
 };
-use php2rust_phpcr::observation::{EventFilterInterface, EventInterface};
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::observation::{EventFilterInterface, EventInterface};
+use php2rs_phpcr_phpcr::{
     CredentialsInterface, ExceptionClass, Iter, OneOrMany, SessionInterface, items,
     repository_interface,
 };

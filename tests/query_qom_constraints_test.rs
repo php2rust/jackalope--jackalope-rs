@@ -5,10 +5,10 @@
 
 use std::sync::Arc;
 
-use php2rust_jackalope::query::qom::{
+use php2rs_jackalope_jackalope::query::qom::{
     AndConstraint, NotConstraint, OrConstraint, PropertyExistence, get_constraints,
 };
-use php2rust_phpcr::query::qom::ConstraintInterface;
+use php2rs_phpcr_phpcr::query::qom::ConstraintInterface;
 
 #[test]
 fn the_parts_come_before_the_constraint() {

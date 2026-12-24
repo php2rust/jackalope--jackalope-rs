@@ -3,8 +3,8 @@
 use std::any::Any;
 use std::sync::Arc;
 
-use php2rust_jackalope::node_type::NodeTypeTemplate;
-use php2rust_phpcr::node_type::{NodeTypeDefinitionInterface, NodeTypeManagerInterface};
+use php2rs_jackalope_jackalope::node_type::NodeTypeTemplate;
+use php2rs_phpcr_phpcr::node_type::{NodeTypeDefinitionInterface, NodeTypeManagerInterface};
 
 use crate::support::{node_type_manager, same};
 

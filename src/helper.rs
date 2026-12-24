@@ -1,8 +1,8 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Helper.php
 
-use php_value::Thrown;
-use php2rust_dom::{Document, NodeId};
-use php2rust_phpcr::{ExceptionClass, RepositoryException};
+use php2rs_compatibility_tools::dom::{Document, NodeId};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::{ExceptionClass, RepositoryException};
 
 /// Helpers for the XML of transports.
 #[derive(Debug, Clone, Copy)]

@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/Validation/Path/SimplePathValidatorTest.php
 
-use php2rust_jackalope::validation::SimplePathValidator;
+use php2rs_jackalope_jackalope::validation::SimplePathValidator;
 
 use crate::validation_support as cases;
 

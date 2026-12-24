@@ -4,20 +4,20 @@ use std::collections::HashMap;
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
 use std::sync::{Arc, LazyLock, Mutex, Weak};
 
-use php_value::numeric::int_cast;
-use php_value::stream::Resource;
-use php_value::{Thrown, Value};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::repository_interface::OPTION_LOCKING_SUPPORTED;
-use php2rust_phpcr::retention::RetentionManagerInterface;
-use php2rust_phpcr::security::{AccessControlException, AccessControlManagerInterface};
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::numeric::int_cast;
+use php2rs_compatibility_tools::value::stream::Resource;
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::repository_interface::OPTION_LOCKING_SUPPORTED;
+use php2rs_phpcr_phpcr::retention::RetentionManagerInterface;
+use php2rs_phpcr_phpcr::security::{AccessControlException, AccessControlManagerInterface};
+use php2rs_phpcr_phpcr::{
     CredentialsInterface, ExceptionClass, Item, ItemExistsException, ItemNotFoundException,
     NamedIter, NamespaceRegistryInterface, NodeInterface, PathNotFoundException, PropertyInterface,
     RepositoryInterface, SessionInterface, SimpleCredentials,
     UnsupportedRepositoryOperationException, WorkspaceInterface, named_items,
 };
-use php2rust_phpcr_utils::PathHelper;
+use php2rs_phpcr_phpcr_utils::PathHelper;
 
 use crate::import_export::ImportExport;
 use crate::support::{is_exception, rethrow};

@@ -3,10 +3,12 @@
 use std::fmt;
 use std::sync::{Arc, Mutex, MutexGuard, Weak};
 
-use php_value::Thrown;
-use php2rust_phpcr::observation::{EventFilterInterface, EventInterface, EventJournalInterface};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{Iter, SessionInterface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::observation::{
+    EventFilterInterface, EventInterface, EventJournalInterface,
+};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{Iter, SessionInterface};
 
 use crate::support::alive;
 use crate::transport::{TransportInterface, undefined_method};

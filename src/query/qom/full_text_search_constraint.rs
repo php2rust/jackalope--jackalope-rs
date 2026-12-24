@@ -2,8 +2,8 @@
 
 use std::sync::Arc;
 
-use php_value::Value;
-use php2rust_phpcr::query::qom::{
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpcr_phpcr::query::qom::{
     ConstraintInterface, ConstraintKind, FullTextSearchInterface, StaticOperandInterface,
 };
 

@@ -2,8 +2,8 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::NodeInterface;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::NodeInterface;
 
 use crate::query::RawRow;
 use crate::support::text;

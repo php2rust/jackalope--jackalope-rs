@@ -2,7 +2,7 @@
 
 use std::sync::Arc;
 
-use php2rust_phpcr::query::qom::{ConstraintInterface, ConstraintKind, NotInterface};
+use php2rs_phpcr_phpcr::query::qom::{ConstraintInterface, ConstraintKind, NotInterface};
 
 /// A constraint that must not hold.
 #[derive(Debug, Clone)]

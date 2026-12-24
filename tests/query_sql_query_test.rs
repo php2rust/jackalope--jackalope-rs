@@ -2,12 +2,12 @@
 
 use std::sync::{Arc, Mutex};
 
-use php_value::{Thrown, Value};
-use php2rust_jackalope::query::{RawColumn, RawRow, SqlQuery};
-use php2rust_jackalope::{FactoryInterface, Object, ObjectManager};
-use php2rust_phpcr::ItemNotFoundException;
-use php2rust_phpcr::mocks::MockQueryResult;
-use php2rust_phpcr::query::{QueryInterface, QueryResultInterface, query_interface};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_jackalope_jackalope::query::{RawColumn, RawRow, SqlQuery};
+use php2rs_jackalope_jackalope::{FactoryInterface, Object, ObjectManager};
+use php2rs_phpcr_phpcr::ItemNotFoundException;
+use php2rs_phpcr_phpcr::mocks::MockQueryResult;
+use php2rs_phpcr_phpcr::query::{QueryInterface, QueryResultInterface, query_interface};
 
 use crate::support::{Fixture, StubTransport, factory, same, throws};
 
@@ -75,7 +75,7 @@ fn testExecute() {
 
 #[test]
 fn testLimit() {
-    use php2rust_jackalope::query::Query;
+    use php2rs_jackalope_jackalope::query::Query;
 
     let query = query(None);
     query.set_limit(37).unwrap();
@@ -84,7 +84,7 @@ fn testLimit() {
 
 #[test]
 fn testOffset() {
-    use php2rust_jackalope::query::Query;
+    use php2rs_jackalope_jackalope::query::Query;
 
     let query = query(None);
     query.set_offset(15).unwrap();

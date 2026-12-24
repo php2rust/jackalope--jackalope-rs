@@ -4,8 +4,8 @@
 
 use std::sync::{Arc, Weak};
 
-use php_value::{Thrown, Value};
-use php2rust_phpcr::{ExceptionClass, exception, node_of};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::{ExceptionClass, exception, node_of};
 
 /// The object behind a weak reference to a part of the session.
 ///

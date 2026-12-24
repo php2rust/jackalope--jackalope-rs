@@ -2,10 +2,10 @@
 
 use std::sync::Arc;
 
-use php2rust_jackalope::observation::Event;
-use php2rust_phpcr::mocks::MockNode;
-use php2rust_phpcr::observation::EventFilterInterface;
-use php2rust_phpcr::{NodeInterface, named_items};
+use php2rs_jackalope_jackalope::observation::Event;
+use php2rs_phpcr_phpcr::mocks::MockNode;
+use php2rs_phpcr_phpcr::observation::EventFilterInterface;
+use php2rs_phpcr_phpcr::{NodeInterface, named_items};
 
 use crate::observation_support::{Filter, event, filter_with};
 use crate::support::strings;

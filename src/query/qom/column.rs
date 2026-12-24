@@ -1,7 +1,7 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/Column.php
 
-use php_value::Thrown;
-use php2rust_phpcr::query::qom::ColumnInterface;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::query::qom::ColumnInterface;
 
 /// A column of the query result.
 #[expect(clippy::struct_field_names, reason = "the names of upstream")]

@@ -4,14 +4,14 @@ use std::mem;
 use std::sync::{Arc, Mutex, Weak};
 
 use indexmap::IndexMap;
-use php_value::Thrown;
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::node_type::{
     NoSuchNodeTypeException, NodeDefinitionTemplateInterface, NodeTypeDefinitionInterface,
     NodeTypeExistsException, NodeTypeInterface, NodeTypeManagerInterface,
     NodeTypeTemplateInterface, PropertyDefinitionTemplateInterface,
 };
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, NamedIter, NamespaceRegistryInterface, RepositoryException, named_items,
 };
 

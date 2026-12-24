@@ -1,7 +1,7 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Validation/Exception/InvalidPathException.php
 
-use php_value::{PhpString, Thrown};
-use php2rust_phpcr::{ExceptionClass, exception};
+use php2rs_compatibility_tools::value::{PhpString, Thrown};
+use php2rs_phpcr_phpcr::{ExceptionClass, exception};
 
 /// A path or a name is not valid.
 #[derive(Debug, Clone, Copy)]

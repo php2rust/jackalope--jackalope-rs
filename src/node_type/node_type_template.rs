@@ -2,11 +2,11 @@
 
 use std::sync::{Arc, Weak};
 
-use php2rust_phpcr::node_type::{
+use php2rs_phpcr_phpcr::node_type::{
     NodeDefinitionInterface, NodeTypeDefinitionInterface, NodeTypeTemplateInterface,
     PropertyDefinitionInterface, Templates,
 };
-use php2rust_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
 
 use crate::node_type::node_type_definition::forward_definition;
 use crate::node_type::{NodeTypeDefinition, NodeTypeManager};

@@ -3,14 +3,16 @@
 use std::any::Any;
 use std::sync::{Arc, OnceLock, Weak};
 
-use php_value::{Thrown, Value};
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::node_type::{
     ConstraintViolationException, NoSuchNodeTypeException, NodeDefinitionInterface,
     NodeTypeDefinitionInterface, NodeTypeInterface, NodeTypeManagerInterface,
     PropertyDefinitionInterface,
 };
-use php2rust_phpcr::{ExceptionClass, NamedIter, PropertyType, ValueFormatException, named_items};
-use php2rust_phpcr_utils::ValueConverter;
+use php2rs_phpcr_phpcr::{
+    ExceptionClass, NamedIter, PropertyType, ValueFormatException, named_items,
+};
+use php2rs_phpcr_phpcr_utils::ValueConverter;
 
 use crate::FactoryInterface;
 use crate::node_type::node_type_definition::forward_definition;

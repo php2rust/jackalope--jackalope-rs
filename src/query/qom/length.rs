@@ -2,7 +2,7 @@
 
 use std::sync::Arc;
 
-use php2rust_phpcr::query::qom::{
+use php2rs_phpcr_phpcr::query::qom::{
     DynamicOperandInterface, LengthInterface, OperandInterface, OperandKind, PropertyValueInterface,
 };
 

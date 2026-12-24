@@ -2,9 +2,9 @@
 
 use std::sync::Weak;
 
-use php2rust_jackalope::node_type::{NodeTypeData, NodeTypeDefinition};
-use php2rust_phpcr::PropertyType;
-use php2rust_phpcr::node_type::NodeTypeDefinitionInterface;
+use php2rs_jackalope_jackalope::node_type::{NodeTypeData, NodeTypeDefinition};
+use php2rs_phpcr_phpcr::PropertyType;
+use php2rs_phpcr_phpcr::node_type::NodeTypeDefinitionInterface;
 
 use crate::support::{factory, xml};
 

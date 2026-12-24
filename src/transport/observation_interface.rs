@@ -2,9 +2,9 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::observation::{EventFilterInterface, EventInterface};
-use php2rust_phpcr::{Iter, SessionInterface};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::observation::{EventFilterInterface, EventInterface};
+use php2rs_phpcr_phpcr::{Iter, SessionInterface};
 
 use crate::transport::TransportInterface;
 

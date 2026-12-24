@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope tests/Jackalope/ImportExport/ImportExportTest.php
 
-use php2rust_jackalope::import_export::ImportExport;
+use php2rs_jackalope_jackalope::import_export::ImportExport;
 
 /// `escapeDataProvider()`: the name, and the name in the XML.
 const NAMES: [(&str, &str); 12] = [

@@ -7,20 +7,20 @@ use std::path::Path;
 use std::sync::{Arc, LazyLock};
 
 use indexmap::IndexMap;
-use php_value::stream::{Resource, fwrite};
-use php_value::{Key, Thrown, Value, base64, html};
-use php2rust_phpcr::import_uuid_behavior_interface::{
+use php2rs_compatibility_tools::value::stream::{Resource, fwrite};
+use php2rs_compatibility_tools::value::{Key, Thrown, Value, base64, html};
+use php2rs_phpcr_phpcr::import_uuid_behavior_interface::{
     IMPORT_UUID_COLLISION_REMOVE_EXISTING, IMPORT_UUID_COLLISION_REPLACE_EXISTING,
     IMPORT_UUID_COLLISION_THROW, IMPORT_UUID_CREATE_NEW,
 };
-use php2rust_phpcr::namespace_registry_interface::{NAMESPACE_SV, PREFIX_JCR, PREFIX_NT};
-use php2rust_phpcr::node_type::ConstraintViolationException;
-use php2rust_phpcr::{
+use php2rs_phpcr_phpcr::namespace_registry_interface::{NAMESPACE_SV, PREFIX_JCR, PREFIX_NT};
+use php2rs_phpcr_phpcr::node_type::ConstraintViolationException;
+use php2rs_phpcr_phpcr::{
     ExceptionClass, InvalidSerializedDataException, ItemExistsException, ItemNotFoundException,
     NamespaceException, NamespaceRegistryInterface, NodeInterface, PropertyInterface, PropertyType,
     RepositoryException,
 };
-use php2rust_phpcr_utils::NodeHelper;
+use php2rs_phpcr_phpcr_utils::NodeHelper;
 
 use crate::Node;
 use crate::import_export::{FilteredXmlReader, XmlNodeType};
@@ -117,7 +117,7 @@ impl ImportExport {
     /// node.
     ///
     /// `uuid_behavior` is a number from
-    /// [`import_uuid_behavior_interface`](php2rust_phpcr::import_uuid_behavior_interface).
+    /// [`import_uuid_behavior_interface`](php2rs_phpcr_phpcr::import_uuid_behavior_interface).
     ///
     /// # Errors
     ///

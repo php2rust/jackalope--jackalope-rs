@@ -2,13 +2,13 @@
 
 use std::sync::Arc;
 
-use php_value::Thrown;
-use php2rust_phpcr::query::qom::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::query::qom::{
     ColumnInterface, ConstraintInterface, OrderingInterface, QueryObjectModelInterface,
     SourceInterface,
 };
-use php2rust_phpcr::query::query_interface;
-use php2rust_phpcr_utils::qom::{
+use php2rs_phpcr_phpcr::query::query_interface;
+use php2rs_phpcr_phpcr_utils::qom::{
     BaseQomToSqlQueryConverter, QomToSql1QueryConverter, Sql1Generator,
 };
 
@@ -65,7 +65,7 @@ forward_query!(
     QueryObjectModelSql1,
     query_interface::SQL,
     Self::statement,
-    || { <NotImplementedException as php2rust_phpcr::ExceptionClass>::thrown("") }
+    || { <NotImplementedException as php2rs_phpcr_phpcr::ExceptionClass>::thrown("") }
 );
 
 impl QueryObjectModelInterface for QueryObjectModelSql1 {

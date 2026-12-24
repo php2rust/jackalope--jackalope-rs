@@ -1,6 +1,8 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Query/QOM/DescendantNodeConstraint.php
 
-use php2rust_phpcr::query::qom::{ConstraintInterface, ConstraintKind, DescendantNodeInterface};
+use php2rs_phpcr_phpcr::query::qom::{
+    ConstraintInterface, ConstraintKind, DescendantNodeInterface,
+};
 
 /// The node is below the node at a path.
 #[derive(Debug, Clone)]

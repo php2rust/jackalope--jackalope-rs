@@ -2,11 +2,11 @@
 
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
-use php2rust_phpcr::query::qom::query_object_model_constants_interface::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::query::qom::query_object_model_constants_interface::{
     JCR_ORDER_ASCENDING, JCR_ORDER_DESCENDING,
 };
-use php2rust_phpcr::query::qom::{
+use php2rs_phpcr_phpcr::query::qom::{
     AndInterface, BindVariableValueInterface, ChildNodeInterface, ChildNodeJoinConditionInterface,
     ColumnInterface, ComparisonInterface, ConstraintInterface, DescendantNodeInterface,
     DescendantNodeJoinConditionInterface, DynamicOperandInterface, EquiJoinConditionInterface,

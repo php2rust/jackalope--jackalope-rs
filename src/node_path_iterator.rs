@@ -5,8 +5,8 @@ use std::iter::FusedIterator;
 use std::sync::Arc;
 
 use indexmap::IndexMap;
-use php_value::Thrown;
-use php2rust_phpcr::NodeInterface;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpcr_phpcr::NodeInterface;
 
 use crate::NodeClass;
 

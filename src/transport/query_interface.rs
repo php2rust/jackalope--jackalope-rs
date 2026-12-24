@@ -1,6 +1,6 @@
 //! Upstream: jackalope/jackalope src/Jackalope/Transport/QueryInterface.php
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::query::{Query, RawRow};
 use crate::transport::TransportInterface;

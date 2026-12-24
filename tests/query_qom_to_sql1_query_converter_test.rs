@@ -2,16 +2,16 @@
 
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
-use php2rust_jackalope::query::qom::{QueryObjectModelFactory, QueryObjectModelSql1};
-use php2rust_jackalope::{FactoryInterface, Object, ObjectManager};
-use php2rust_phpcr::query::qom::query_object_model_constants_interface::JCR_OPERATOR_EQUAL_TO;
-use php2rust_phpcr::query::qom::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_jackalope_jackalope::query::qom::{QueryObjectModelFactory, QueryObjectModelSql1};
+use php2rs_jackalope_jackalope::{FactoryInterface, Object, ObjectManager};
+use php2rs_phpcr_phpcr::query::qom::query_object_model_constants_interface::JCR_OPERATOR_EQUAL_TO;
+use php2rs_phpcr_phpcr::query::qom::{
     ColumnInterface, ComparisonInterface, ConstraintInterface, DynamicOperandInterface,
     OrderingInterface, QueryObjectModelFactoryInterface, QueryObjectModelInterface,
     SourceInterface, StaticOperandInterface,
 };
-use php2rust_phpcr_utils::qom::QueryBuilder;
+use php2rs_phpcr_phpcr_utils::qom::QueryBuilder;
 
 /// `QueryObjectModelFactorySql1`, which makes the queries for SQL1.
 #[derive(Debug)]

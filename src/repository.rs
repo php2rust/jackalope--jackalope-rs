@@ -3,9 +3,9 @@
 use std::any::Any;
 use std::sync::{Arc, Mutex, OnceLock, Weak};
 
-use php_value::{Key, PhpArray, Thrown, Value};
-use php2rust_phpcr::poison::IgnorePoison;
-use php2rust_phpcr::{
+use php2rs_compatibility_tools::value::{Key, PhpArray, Thrown, Value};
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::{
     CredentialsInterface, ExceptionClass, RepositoryException, RepositoryInterface,
     SessionInterface, SimpleCredentials, repository_interface,
 };

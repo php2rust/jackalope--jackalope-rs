@@ -2,12 +2,12 @@
 
 use std::sync::{Arc, Mutex, Weak};
 
-use php_value::{Thrown, Value};
-use php2rust_phpcr::node_type::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpcr_phpcr::node_type::{
     ItemDefinitionInterface, NodeTypeInterface, NodeTypeManagerInterface,
     PropertyDefinitionInterface, PropertyDefinitionTemplateInterface,
 };
-use php2rust_phpcr::poison::IgnorePoison;
+use php2rs_phpcr_phpcr::poison::IgnorePoison;
 
 use crate::node_type::{PropertyDefinition, PropertyDefinitionData};
 
